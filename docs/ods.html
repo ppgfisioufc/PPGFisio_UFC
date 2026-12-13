@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>ODS</title>
+
+<script src="site_libs/header-attrs-2.32/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/flatly.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/textmate.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<link href="site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet" />
+<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<link href="site_libs/datatables-css-0.0.0/datatables-crosstalk.css" rel="stylesheet" />
+<script src="site_libs/datatables-binding-0.34.0/datatables.js"></script>
+<link href="site_libs/dt-core-1.13.6/css/jquery.dataTables.min.css" rel="stylesheet" />
+<link href="site_libs/dt-core-1.13.6/css/jquery.dataTables.extra.css" rel="stylesheet" />
+<script src="site_libs/dt-core-1.13.6/js/jquery.dataTables.min.js"></script>
+<script src="site_libs/pdfmake-1.13.6/pdfmake.js"></script>
+<script src="site_libs/pdfmake-1.13.6/vfs_fonts.js"></script>
+<link href="site_libs/dt-ext-buttons-1.13.6/css/buttons.dataTables.min.css" rel="stylesheet" />
+<script src="site_libs/dt-ext-buttons-1.13.6/js/dataTables.buttons.min.js"></script>
+<script src="site_libs/dt-ext-buttons-1.13.6/js/buttons.html5.min.js"></script>
+<script src="site_libs/dt-ext-buttons-1.13.6/js/buttons.colVis.min.js"></script>
+<script src="site_libs/dt-ext-buttons-1.13.6/js/buttons.print.min.js"></script>
+<link href="site_libs/dt-ext-responsive-1.13.6/css/responsive.dataTables.min.css" rel="stylesheet" />
+<script src="site_libs/dt-ext-responsive-1.13.6/js/dataTables.responsive.min.js"></script>
+<link href="site_libs/dt-plugin-searchhighlight-1.13.6/source.css" rel="stylesheet" />
+<script src="site_libs/dt-plugin-searchhighlight-1.13.6/jquery.highlight.js"></script>
+<script src="site_libs/dt-plugin-searchhighlight-1.13.6/source.min.js"></script>
+<link href="site_libs/crosstalk-1.2.2/css/crosstalk.min.css" rel="stylesheet" />
+<script src="site_libs/crosstalk-1.2.2/js/crosstalk.min.js"></script>
+<link href="site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet" />
+<link href="site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet" />
+<link rel="shortcut icon" href="favicon_io/android-chrome-192x192.png" sizes="192x192" type="image/png">
+<link rel="shortcut icon" href="favicon_io/android-chrome-512x512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="favicon_io/apple-touch-icon.png" type="image/png">
+<link rel="icon" href="favicon_io/favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="icon" href="favicon_io/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="shortcut icon" href="favicon_io/favicon.ico" type="image/x-icon">
+<meta name="citation_doi" content="doi:10.5281/zenodo.8322622"/>
+<meta name="Doi" content="doi:10.5281/zenodo.8322622"/>
+<meta name="DC.Identifier" content="doi:10.5281/zenodo.8322622"/>
+<meta name="DC.DOI" content="doi:10.5281/zenodo.8322622"/>
+<meta name="DC.Identifier.DOI" content="doi:10.5281/zenodo.8322622"/>
+<meta name="DOIs" content="doi:10.5281/zenodo.8322622"/>
+<meta name="bepress_citation_doi" content="doi:10.5281/zenodo.8322622"/>
+<meta name="rft_id" content="doi:10.5281/zenodo.8322622"/></head>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+<link rel="stylesheet" href="CSS/generic.css" type="text/css" />
+<link rel="stylesheet" href="CSS/logo-above-toc.css" type="text/css" />
+<link rel="stylesheet" href="CSS/main-color.css" type="text/css" />
+<link rel="stylesheet" href="CSS/narrow-margins.css" type="text/css" />
+<link rel="stylesheet" href="CSS/responsive.css" type="text/css" />
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html"></a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li>
+  <a href="index.html">
+    <span class="fa fa-home"></span>
+     
+    
+  </a>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Programa
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="programa.html">-Programa-</a>
+    </li>
+    <li>
+      <a href="programa.html#area-avaliacao">Área de avaliação</a>
+    </li>
+    <li>
+      <a href="programa.html#area-concentracao">Área de concentração</a>
+    </li>
+    <li>
+      <a href="programa.html#linha-pesquisa">Linhas de pesquisa</a>
+    </li>
+    <li>
+      <a href="programa.html#projeto-pesquisa">Projetos de pesquisa</a>
+    </li>
+    <li>
+      <a href="programa.html#agendas-pesquisa">Agendas de pesquisa</a>
+    </li>
+    <li>
+      <a href="programa.html#financiadores">Financiadores</a>
+    </li>
+    <li>
+      <a href="programa.html#infraestrutura">Infraestrutura</a>
+    </li>
+    <li>
+      <a href="programa.html#laboratorios-pesquisa">Laboratórios de pesquisa</a>
+    </li>
+    <li>
+      <a href="programa.html#cursos">Cursos</a>
+    </li>
+    <li>
+      <a href="programa.html#estrutura-curricular">Estrutura curricular</a>
+    </li>
+    <li>
+      <a href="programa.html#editais">Processo seletivo para ingresso</a>
+    </li>
+    <li>
+      <a href="programa.html#bolsas">Bolsas de estudo</a>
+    </li>
+    <li>
+      <a href="programa.html#calendarios">Calendários</a>
+    </li>
+    <li>
+      <a href="programa.html#turmas">Turmas</a>
+    </li>
+    <li>
+      <a href="programa.html#convenios">Convênios institucionais</a>
+    </li>
+    <li>
+      <a href="programa.html#cooperacao">Cooperação entre instituições</a>
+    </li>
+    <li>
+      <a href="programa.html#internacional">Internacionalização</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Pessoas
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="pessoas.html">-Pessoas-</a>
+    </li>
+    <li>
+      <a href="pessoas.html#secretaria">Secretaria</a>
+    </li>
+    <li>
+      <a href="pessoas.html#coordenacao">Coordenação</a>
+    </li>
+    <li>
+      <a href="pessoas.html#docentes">Docentes</a>
+    </li>
+    <li>
+      <a href="pessoas.html#posdocs">Pós-doutorandos</a>
+    </li>
+    <li>
+      <a href="pessoas.html#discentes">Discentes</a>
+    </li>
+    <li>
+      <a href="pessoas.html#egressos">Egressos</a>
+    </li>
+    <li>
+      <a href="pessoas.html#encerrados">Encerrados</a>
+    </li>
+    <li>
+      <a href="pessoas.html#bacharelado">Bacharelado</a>
+    </li>
+    <li>
+      <a href="pessoas.html#grupos-pesquisa">Grupos de pesquisa</a>
+    </li>
+    <li>
+      <a href="pessoas.html#participantes-externos">Participantes externos</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Teses/dissertações
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="repositorio.html">-Teses e dissertações-</a>
+    </li>
+    <li>
+      <a href="repositorio.html#bancas-examinadoras">Bancas examinadoras</a>
+    </li>
+    <li>
+      <a href="repositorio.html#teses">Teses</a>
+    </li>
+    <li>
+      <a href="repositorio.html#dissertacoes">Dissertações</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Bibliográfica
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="bibliografica.html">-Bibliográfica-</a>
+    </li>
+    <li>
+      <a href="bibliografica.html#jornal-revista">Artigo em jornal ou revista</a>
+    </li>
+    <li>
+      <a href="bibliografica.html#artigo-periodico">Artigo em periódico</a>
+    </li>
+    <li>
+      <a href="bibliografica.html#livro">Livro</a>
+    </li>
+    <li>
+      <a href="bibliografica.html#partitura">Partitura</a>
+    </li>
+    <li>
+      <a href="bibliografica.html#trabalho-em-anais">Trabalho em anais</a>
+    </li>
+    <li>
+      <a href="bibliografica.html#traducao">Tradução</a>
+    </li>
+    <li>
+      <a href="bibliografica.html#outro">Outro</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Técnica
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="tecnica.html">-Técnica-</a>
+    </li>
+    <li>
+      <a href="tecnica.html#apresentacao-trabalho">Apresentação de trabalho</a>
+    </li>
+    <li>
+      <a href="tecnica.html#cartas-mapas">Cartas, mapas ou similares</a>
+    </li>
+    <li>
+      <a href="tecnica.html#curso-curta-duracao">Curso de curta duração</a>
+    </li>
+    <li>
+      <a href="tecnica.html#aplicativo">Desenvolvimento de aplicativo</a>
+    </li>
+    <li>
+      <a href="tecnica.html#didatico-instrucional">Desenvolvimento de material didático e instrucional</a>
+    </li>
+    <li>
+      <a href="tecnica.html#produto">Desenvolvimento de produto</a>
+    </li>
+    <li>
+      <a href="tecnica.html#tecnica">Desenvolvimento de técnica</a>
+    </li>
+    <li>
+      <a href="tecnica.html#editoria">Editoria</a>
+    </li>
+    <li>
+      <a href="tecnica.html#manutencao-obra">Manutenção de obra artística</a>
+    </li>
+    <li>
+      <a href="tecnica.html#maquete">Maquete</a>
+    </li>
+    <li>
+      <a href="tecnica.html#organizacao-evento">Organização de evento</a>
+    </li>
+    <li>
+      <a href="tecnica.html#patente">Patente</a>
+    </li>
+    <li>
+      <a href="tecnica.html#radio-tv">Programa de rádio ou TV</a>
+    </li>
+    <li>
+      <a href="tecnica.html#relatorio-pesquisa">Relatório de pesquisa</a>
+    </li>
+    <li>
+      <a href="tecnica.html#servico-tecnico">Serviço técnico</a>
+    </li>
+    <li>
+      <a href="tecnica.html#outro">Outro</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Destaque
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="destaques.html">-Destaques-</a>
+    </li>
+    <li>
+      <a href="destaques.html#egressos-destaque">Egressos de destaque</a>
+    </li>
+    <li>
+      <a href="destaques.html#destaque-altmetric">Produção: Engajamento</a>
+    </li>
+    <li>
+      <a href="destaques.html#destaque-citescore">Produção: Citações</a>
+    </li>
+    <li>
+      <a href="destaques.html#destaque-sjr">Produção: Prestígio do periódico</a>
+    </li>
+    <li>
+      <a href="destaques.html#premios">Prêmios</a>
+    </li>
+    <li>
+      <a href="destaques.html#premio-capes">Prêmio CAPES de Tese</a>
+    </li>
+    <li>
+      <a href="destaques.html#representatividade">Representatividade</a>
+    </li>
+    <li>
+      <a href="destaques.html#divulgacao">Divulgação científica</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Impacto
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="impactos.html">-Impactos-</a>
+    </li>
+    <li>
+      <a href="impactos.html#impacto-educacional">Impacto educacional</a>
+    </li>
+    <li>
+      <a href="impactos.html#impacto-cientifico">Impacto científico</a>
+    </li>
+    <li>
+      <a href="impactos.html#impacto-tecnologico">Impacto tecnológico/econômico</a>
+    </li>
+    <li>
+      <a href="impactos.html#impacto-sociocultural">Impacto sociocultural</a>
+    </li>
+    <li>
+      <a href="impactos.html#acoes-pandemia">Ações durante a pandemia</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    ODS
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="ods.html">-ODS-</a>
+    </li>
+    <li>
+      <a href="ods.html#ods">Objetivos do desenvolvimento sustentável</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-1">ODS 1 – Erradicação da pobreza</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-2">ODS 2 – Fome zero e agricultura sustentável</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-3">ODS 3 – Saúde e bem-estar</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-4">ODS 4 – Educação de qualidade</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-5">ODS 5 – Igualdade de gênero</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-6">ODS 6 – Água potável e saneamento</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-7">ODS 7 – Energia limpa e acessível</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-8">ODS 8 – Trabalho decente e crescimento econômico</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-9">ODS 9 – Indústria, inovação e infraestrutura</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-10">ODS 10 – Redução das desigualdades</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-11">ODS 11 – Cidades e comunidades sustentáveis</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-12">ODS 12 – Consumo e produção responsáveis</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-13">ODS 13 – Ação contra a mudança global do clima</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-14">ODS 14 – Vida na água</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-15">ODS 15 – Vida terrestre</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-16">ODS 16 – Paz, justiça e instituições eficazes</a>
+    </li>
+    <li>
+      <a href="ods.html#ods-17">ODS 17 – Parcerias e meios de implementação</a>
+    </li>
+  </ul>
+</li>
+<li>
+  <a href="downloads.html">Download</a>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Autoavaliação
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="autoavaliacao-2025-2028.html">2025-2028</a>
+    </li>
+    <li>
+      <a href="autoavaliacao-2021-2024.html">2021-2024</a>
+    </li>
+    <li>
+      <a href="autoavaliacao-2017-2020.html">2017-2020</a>
+    </li>
+    <li>
+      <a href="autoavaliacao-2013-2016.html">2013-2016</a>
+    </li>
+    <li>
+      <a href="autoavaliacao-2010-2012.html">2010-2012</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Relatório
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="consolidado.pdf">
+        <span class="fa fa-file-pdf"></span>
+         
+        Consolidado
+      </a>
+    </li>
+    <li>
+      <a href="autoavaliacao-2025-2028.pdf">
+        <span class="fa fa-file-pdf"></span>
+         
+        2025-2028
+      </a>
+    </li>
+    <li>
+      <a href="autoavaliacao-2021-2024.pdf">
+        <span class="fa fa-file-pdf"></span>
+         
+        2021-2024
+      </a>
+    </li>
+    <li>
+      <a href="autoavaliacao-2017-2020.pdf">
+        <span class="fa fa-file-pdf"></span>
+         
+        2017-2020
+      </a>
+    </li>
+    <li>
+      <a href="autoavaliacao-2013-2016.pdf">
+        <span class="fa fa-file-pdf"></span>
+         
+        2013-2016
+      </a>
+    </li>
+    <li>
+      <a href="autoavaliacao-2010-2012.pdf">
+        <span class="fa fa-file-pdf"></span>
+         
+        2010-2012
+      </a>
+    </li>
+  </ul>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        <li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    <span class="fa fa-share-nodes"></span>
+     
+    
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="mailto:ppgfisio@ufc.br">
+        <span class="fa fa-envelope"></span>
+         
+        E-mail
+      </a>
+    </li>
+    <li>
+      <a href="https://ppgfisio.ufc.br/pt/">
+        <span class="fa fa-globe"></span>
+         
+        Site
+      </a>
+    </li>
+    <li>
+      <a href="https://www.instagram.com/hppgfisioufc/">
+        <span class="fa fa-instagram"></span>
+         
+        Instagram
+      </a>
+    </li>
+    <li>
+      <a href="https://www.facebook.com/people/PPGFisio-Mestrado-em-Fisioterapia-e-Funcionalidade-UFC/100071559772187">
+        <span class="fa fa-facebook"></span>
+         
+        Facebook
+      </a>
+    </li>
+    <li>
+      <a href="https://sucupira-v2.capes.gov.br/observatorio/detalhamento/programas/208035">
+        <span class="fa fa-binoculars"></span>
+         
+        Observatório CAPES
+      </a>
+    </li>
+  </ul>
+</li>
+<li>
+  <a href="https://github.com/FerreiraAS/observatorio">
+    <span class="fa fa-github"></span>
+     
+    
+  </a>
+</li>
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+<!--Script for adding a Google Translation bar-->
+
+<html lang="pt-BR">
+<div align="right" id="google_translate_element"></div>
+
+<script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({pageLanguage: 'pt'}, 'google_translate_element');
+}
+</script>
+
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script> 
+
+</html>
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">ODS</h1>
+
+</div>
+
+
+<!--set up-->
+<!--load caches-->
+<!--script for inserting LOGO ABOVE THE TOC-->
+<script>
+$(document).ready(function() {
+  $('#TOC').parent().prepend('<div id=\"nav_logo\"><img src="PPG/Images/logo-programa.png"></div>');
+  });
+</script>
+<!--script for sharing-->
+<p align="right">
+<a
+href="https://twitter.com/intent/tweet?url=https://github.com/FerreiraAS"><svg preserveAspectRatio="none" aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:2em;width:2em;vertical-align:-0.125em;margin-left:0.2em;margin-right:0.2em;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a>
+<a
+href="https://www.facebook.com/sharer.php?u=https://github.com/FerreiraAS"><svg preserveAspectRatio="none" aria-hidden="true" role="img" viewBox="0 0 448 512" style="height:2em;width:2em;vertical-align:-0.125em;margin-left:0.2em;margin-right:0.2em;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64h98.2V334.2H109.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H255V480H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64z"/></svg></a>
+<a
+href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https://github.com/FerreiraAS"><svg preserveAspectRatio="none" aria-hidden="true" role="img" viewBox="0 0 448 512" style="height:2em;width:2em;vertical-align:-0.125em;margin-left:0.2em;margin-right:0.2em;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg></a>
+</p>
+<p><br></p>
+<div id="ods" class="section level2">
+<h2><strong>Objetivos do Desenvolvimento Sustentável</strong></h2>
+<!--script for generating HORIZONTAL LINE-->
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<style>
+.ods-resumo {display:grid;grid-template-columns:minmax(0, 37%) 1fr;align-items:center;gap:2rem;margin:1.5em 0 2em}
+.ods-resumo svg {width:100%;max-width:360px;justify-self:center}
+.ods-resumo svg a:hover circle,.ods-resumo svg a:focus circle {stroke-width:56}
+.ods-legenda > * {display:grid;grid-template-columns:1fr 2.2em 4.6em;text-align:right;align-items:center;border-bottom:1px solid #dce3e7;padding:.48em 0;font-variant-numeric:tabular-nums}
+.ods-legenda > * > :first-child {text-align:left;display:flex;align-items:center;gap:.65em}
+.ods-legenda i {flex:none;width:.85em;height:.85em;border-radius:50%}
+.ods-legenda a:hover,.ods-legenda a:focus {background:#f1f5f8}
+@media(max-width:760px){.ods-resumo{grid-template-columns:1fr;gap:1rem}.ods-resumo svg{max-width:270px}}
+</style>
+<div class="ods-resumo">
+<svg viewBox="0 0 300 300" role="group" aria-label="Distribuição das associações por ODS">
+<a href="#ods-1" aria-label="ODS 1 – Erradicação da pobreza — 1 (12,5%)">
+<title>
+ODS 1 – Erradicação da pobreza — 1 (12,5%)
+</title>
+<circle cx="150" cy="150" r="119" fill="none" stroke="#E5243B" stroke-width="48" pathLength="100" stroke-dasharray="12.250000 100" transform="rotate(-90.000000 150 150)"/></a><a href="#ods-3" aria-label="ODS 3 – Saúde e bem-estar — 6 (75,0%)">
+<title>
+ODS 3 – Saúde e bem-estar — 6 (75,0%)
+</title>
+<circle cx="150" cy="150" r="119" fill="none" stroke="#4C9F38" stroke-width="48" pathLength="100" stroke-dasharray="74.750000 100" transform="rotate(-45.000000 150 150)"/></a><a href="#ods-5" aria-label="ODS 5 – Igualdade de gênero — 1 (12,5%)">
+<title>
+ODS 5 – Igualdade de gênero — 1 (12,5%)
+</title>
+<circle cx="150" cy="150" r="119" fill="none" stroke="#FF3A21" stroke-width="48" pathLength="100" stroke-dasharray="12.250000 100" transform="rotate(225.000000 150 150)"/></a><g text-anchor="middle" fill="#172735"><text x="150" y="148" font-size="48" font-weight="700">8</text><text x="150" y="174" font-size="16">associações</text></g>
+</svg>
+<div class="ods-legenda">
+<div>
+<strong>Objetivo</strong><strong>N</strong><strong>%</strong>
+</div>
+<a href="#ods-1"><span><i style="background:#E5243B"></i>ODS 1 –
+Erradicação da
+pobreza</span><b>1</b><span>12,5%</span></a><a href="#ods-3"><span><i style="background:#4C9F38"></i>ODS
+3 – Saúde e
+bem-estar</span><b>6</b><span>75,0%</span></a><a href="#ods-5"><span><i style="background:#FF3A21"></i>ODS
+5 – Igualdade de gênero</span><b>1</b><span>12,5%</span></a>
+</div>
+</div>
+<div class="datatables html-widget html-fill-item" id="htmlwidget-20a9fbcc1279f67ade21" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-20a9fbcc1279f67ade21">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[["2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2020","2019","2019","2019","2019","2019","2019","2019","2019","2019"],["&lt;P&gt;EFFECTS OF WEARING COMPRESSION STOCKINGS ON EXERCISE PERFORMANCE AND ASSOCIATED INDICATORS: A SYSTEMATIC REVIEW&lt;/P&gt;","A ASSOBRAFIR REFORÇA SUA MISSÃO NO ENFRENTAMENTO À PANDEMIA DA COVID-19.","A SAÚDE DO IDOSO NA GRADUAÇÃO EM FISIOTERAPIA NO BRASIL: UM ESTUDO TRANSVERSAL","A SINGLE BOUT OF DOWNHILL RUNNING ATTENUATES SUBSEQUENT LEVEL RUNNING-INDUCED FATIGUE","ALTERAÇÕES POSTURAIS: A CARACTERIZAÇÃO DE DISCENTES DE FISIOTERAPIA EM UMA INSTITUIÇÃO DO ENSINO SUPERIOR EM FORTALEZA/CE","ALTERAÇÕES PULMONARES CAUSADAS PELO NOVO CORONAVÍRUS (COVID-19) E O USO DA VENTILAÇÃO MECÂNICA INVASIVA","ARE THE INTERNATIONAL CLASSIFICATION OF FUNCTIONING, DISABILITY AND HEALTH (ICF) DOMAINS CONSIDERED IN THE OBSTRUCTIVE SLEEP APNEA INSTRUMENTS? AN INTEGRATIVE REVIEW","ASSESSING PHYSICAL ACTIVITY IN PEOPLE WITH MENTAL ILLNESS: 23-COUNTRY RELIABILITY AND VALIDITY OF THE SIMPLE PHYSICAL ACTIVITY QUESTIONNAIRE (SIMPAQ)","ASSESSMENT OF RELIGIOUS COPING IN PATIENTS WITH COPD","ASSOCIATION BETWEEN LOW BACK PAIN AND BIOMEDICAL BELIEFS IN ACADEMICS OF PHYSIOTHERAPY","AVALIAÇÃO E INTERVENÇÃO PARA A REABILITAÇÃO CARDIOPULMONAR DE PACIENTES RECUPERADOS DA COVID-19","BIOPSYCHOSOCIAL MODEL IN HEALTH CARE: REFLECTIONS IN THE PRODUCTION OF FUNCTIONING AND DISABILITY DATA","BURNOUT AND QUALITY OF LIFE AMONG CORRECTIONAL OFFICERS IN A WOMEN?S CORRECTIONAL FACILITY","CLINICAL CORRELATES OF SARCOPENIA AND FALLS IN PARKINSON’S DISEASE","CLINICAL DECISION ALGORITHM ASSOCIATED WITH RETURN TO SPORT AFTER ANTERIOR CRUCIATE LIGAMENT RECONSTRUCTION","CONFIABILIDADE E VALIDADE DO WORLD HEALTH ORGANIZATION DISABILITY ASSESSMENT SCHEDULE PARA PESSOAS COM OBESIDADE MÓRBIDA","CORRESPONDENCE: FUNCTIONING ASSESSMENT BY THE WORLD HEALTH ORGANIZATION DISABILITY ASSESSMENT SCHEDULE 2.0 ? WHODAS","CROSS-CULTURAL ADAPTATION TO BRAZILIAN PORTUGUESE AND ASSESSMENT OF THE MEASUREMENT PROPERTIES OF THE QUESTIONNAIRE FOR URINARY INCONTINENCE DIAGNOSIS (QUID)","DO DIFFERENCES BETWEEN THE TRAINING LOAD PERCEIVED BY ELITE BEACH VOLLEYBALL PLAYERS AND THAT PLANNED BY COACHES AFFECT NEUROMUSCULAR FUNCTION?","DOES REST INTERVAL BETWEEN SETS AFFECT RESISTANCE TRAINING VOLUME, DENSITY, AND RATING OF PERCEIVED EXERTION WHEN ADOPTING THE CRESCENT PYRAMID SYSTEM IN YOUNG WOMEN?","DURATION AND QUALITY OF SLEEP IN SPRINT AND RECOVERY PERFORMANCE OF ELITE ATHLETES","EFFECTS OF A POWER STRENGTH TRAINING USING ELASTIC RESISTANCE EXERCISES ON THE MOTOR AND NON-MOTOR SYMPTOMS IN PATIENTS WITH PARKINSON?S DISEASE H&amp;Y 1-3: STUDY PROTOCOL FOR A RANDOMISED CONTROLLED TRIAL (PARK-BAND STUDY)","EFFECTS OF INDIVIDUAL PELVIC FLOOR MUSCLE TRAINING VS INDIVIDUAL TRAINING PROGRESSING TO GROUP TRAINING VS GROUP TRAINING ALONE IN WOMEN WITH STRESS URINARY INCONTINENCE: A RANDOMIZED CLINICAL TRIAL","EPIDEMIOLOGY AND ASSOCIATED FACTORS FOR CROSSFIT-RELATED MUSCULOSKELETAL INJURIES: A CROSS-SECTIONAL STUDY","EXISTE ASSOCIAÇÃO ENTRE NÍVEL DE ATIVIDADE FÍSICA E COMPOSIÇÃO CORPORAL EM ADOLESCENTES?","INTER-EXAMINER AGREEMENT OF MUSCULOSKELETAL AND VISCERAL TESTS TO ASSESS THE PELVIC REGION IN WOMEN WITH STRESS URINARY INCONTINENCE","INTERACTION OF FOOT AND HIP FACTORS IDENTIFIES ACHILLES TENDINOPATHY OCCURRENCE IN RECREATIONAL RUNNERS","IS THE RPE PLANNED BY THE PERSONAL TRAINER SIMILAR TO SUBJECT?S PERCEPTION? A PILOT STUDY","KNOWLEDGE AND ATTITUDE ABOUT COMPLEMENTARY AND ALTERNATIVE MEDICINE: PERCEPTIONS OF BRAZILIAN HEALTH CARE STUDENTS","LETTER TO THE EDITOR REGARDING THE PAPER -EVALUATION OF FUNCTIONAL DISABILITY AFTER CHIKUNGUNYA INFECTION-","MOBILITY AND CLINICAL OUTCOME OF PATIENTS ADMITTED TO AN INTENSIVE CARE UNIT","NOVEL RENAL BIOMARKERS SHOW THAT CREATINE SUPPLEMENTATION IS SAFE: A DOUBLE-BLIND, PLACEBO-CONTROLLED RANDOMIZED CLINICAL TRIAL","PELVIC FLOOR DYSFUNCTION DISTRESS IS CORRELATED WITH QUALITY OF LIFE, BUT NOT WITH MUSCLE FUNCTION","PELVIC FLOOR ULTRASOUND FINDS AFTER EPISIOTOMY AND SEVERE PERINEAL TEAR: SYSTEMATIC REVIEW AND META-ANALYSIS","PERCEPÇÃO DE PUÉRPERAS QUANTO ÀS BOAS PRÁTICAS DE ASSISTÊNCIA AO TRABALHO DE PARTO E PARTO","PERFIL DEMOGRÁFICO E CLÍNICO DE PACIENTES COM DIAGNÓSTICO DE COVID-19 EM UM HOSPITAL PÚBLICO DE REFERÊNCIA NA CIDADE DE FORTALEZA-CEARÁ","PREVALENCE AND FACTORS ASSOCIATED WITH CONSTIPATION IN PREMENOPAUSAL WOMEN: A COMMUNITY-BASED STUDY","PREVALENCE OF SMARTPHONE ADDICTION AND ASSOCIATED FACTORS IN BRAZILIAN ADULTS","PREVALÊNCIA DE CRIANÇAS IDENTIFICADAS COM DIFICULDADES MOTORAS","RECURSOS E TÉCNICAS FISIOTERAPÊUTICAS QUE DEVEM SER UTILIZADAS COM CAUTELA OU EVITADAS EM PACIENTES COM COVID-19","RELATIONSHIP BETWEEN PHYSICAL ACTIVITY, DEPRESSIVE SYMPTOMS AND LOW BACK PAIN RELATED DISABILITY IN OLDER ADULTS WITH LOW BACK PAIN: A CROSS-SECTIONAL MEDIATION ANALYSIS","RELATIONSHIP BETWEEN VESTIBULAR DYSFUNCTION AND QUALITY OF LIFE IN CLIMACTERIC WOMEN","RESPONSE TO COMMENT: ISCHEMIC PRECONDITIONING AND EXERCISE PERFORMANCE: SHEDDING LIGHT THROUGH SMALLEST WORTHWHILE","RESPONSES OF PLASMA ADIPOKINES TO HIGH INTENSITY INTERVAL TRAINING: SYSTEMATIC REVIEW","RESPONSIVENESS OF PELVIC FLOOR DISTRESS INVENTORY (PFDI-20) AND PELVIC FLOOR IMPACT QUESTIONNAIRE (PFIQ-7) AFTER PELVIC FLOOR MUSCLE TRAINING IN WOMEN WITH STRESS AND MIXED URINARY INCONTINENCE","SLEEP QUALITY MONITORING IN INDIVIDUAL SPORTS ATHLETES: PARAMETERS AND DEFINITIONS BY SYSTEMATIC REVIEW","THE IMPACT OF URINARY INCONTINENCE ON SEXUAL FUNCTION: A SYSTEMATIC REVIEW","THE MINI-BESTEST IS AN INDEPENDENT PREDICTOR OF FALLS IN PARKINSON DISEASE","TIME COURSE OF RECOVERY FOR PERFORMANCE ATTRIBUTES AND CIRCULATING MARKERS OF MUSCLE DAMAGE FOLLOWING A RUGBY UNION MATCH IN AMATEUR ATHLETES","USE AND WEIGHT OF SHOULDER BAG IN FEMALE GAIT AND ASSOCIATED FACTORS","VALIDAÇÃO DA VERSÃO BRASILEIRA DO WORLD HEALTH ORGANIZATION DISABILITY ASSESSMENT SCHEDULE 2.0 EM INDIVÍDUOS HIV/AIDS","ASSESSMENT OF QUALITY OF MOVEMENT DURING A LATERAL STEP-DOWN TEST: NARRATIVE REVIEW","HAND-HELD DYNAMOMETER IDENTIFIES ASYMMETRIES IN TORQUE OF THE QUADRICEPS MUSCLE AFTER ANTERIOR CRUCIATE LIGAMENT RECONSTRUCTION","INSTRUMENTS THAT EVALUATE THE FUNCTIONING IN INDIVIDUALS AFFECTED WITH CHIKUNGUNYA AND THE INTERNATIONAL CLASSIFICATION OF FUNCTIONING. A SYSTEMATIC REVIEW","INTRAEXAMINER AND INTEREXAMINER REPRODUCIBILITY OF THE DOWNING TEST FOR SACROILIAC JOINT EVALUATION OF SYMPTOMATIC AND ASYMPTOMATIC INDIVIDUALS","PSYCHOMETRIC PROPERTIES OF WHODAS FOR USE IN PATIENTS WITH CHIKUNGUNYA IN BRAZIL","RELATIONSHIP BETWEEN MATERNAL ADVERSE CHILDHOOD EXPERIENCES AND INFANT DEVELOPMENT","THOUGHTS ON THE DISCUSSION ABOUT THE REVISION OF THE INTERNATIONAL CLASSIFICATION OF FUNCTIONING, DISABILITY AND HEALTH (ICF) SCHEME","USO DA OXIGENOTERAPIA EM PACIENTES AGUDOS: UMA REVISÃO SISTEMÁTICA","UTILIZAÇÃO DO MODELO BIOPSICOSSOCIAL NO ESTUDO DA ANATOMIA HUMANA NO CURSO DE FISIOTERAPIA: RELATO DE EXPERIÊNCIA"],["BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA"],["<a href=\"https://doi.org/10.2147/oajsm.s198809\" target=\"_blank\" rel=\"noopener\">10.2147/oajsm.s198809<\/a>","<a href=\"https://doi.org/10.47066/2177-9333.ac20.covid19.001\" target=\"_blank\" rel=\"noopener\">10.47066/2177-9333.ac20.covid19.001<\/a>","<a href=\"https://doi.org/10.1590/1809-2950/19008627012020\" target=\"_blank\" rel=\"noopener\">10.1590/1809-2950/19008627012020<\/a>","<a href=\"https://doi.org/10.1038/s41598-020-76008-2\" target=\"_blank\" rel=\"noopener\">10.1038/s41598-020-76008-2<\/a>","<a href=\"https://doi.org/10.33233/fb.v21i4.1168\" target=\"_blank\" rel=\"noopener\">10.33233/fb.v21i4.1168<\/a>","<a href=\"https://doi.org/10.12662/2317-3076jhbs.v8i1.3185.p1-3.2020\" target=\"_blank\" rel=\"noopener\">10.12662/2317-3076jhbs.v8i1.3185.p1-3.2020<\/a>","<a href=\"https://doi.org/10.1007/s11325-020-02173-3\" target=\"_blank\" rel=\"noopener\">10.1007/s11325-020-02173-3<\/a>","<a href=\"https://doi.org/10.1186/s12888-020-2473-0\" target=\"_blank\" rel=\"noopener\">10.1186/s12888-020-2473-0<\/a>","<a href=\"https://doi.org/10.1590/1806-3713/e20180150\" target=\"_blank\" rel=\"noopener\">10.1590/1806-3713/e20180150<\/a>","<a href=\"https://doi.org/10.1097/brs.0000000000003487\" target=\"_blank\" rel=\"noopener\">10.1097/brs.0000000000003487<\/a>","<a href=\"https://doi.org/10.47066/2177-9333.ac20.covid19.018\" target=\"_blank\" rel=\"noopener\">10.47066/2177-9333.ac20.covid19.018<\/a>","<a href=\"https://doi.org/10.1590/1980-5918.033.ao21\" target=\"_blank\" rel=\"noopener\">10.1590/1980-5918.033.ao21<\/a>","<a href=\"https://doi.org/10.47626/1679-4435-2020-561\" target=\"_blank\" rel=\"noopener\">10.47626/1679-4435-2020-561<\/a>","<a href=\"https://doi.org/10.1371/journal.pone.0227238\" target=\"_blank\" rel=\"noopener\">10.1371/journal.pone.0227238<\/a>","<a href=\"https://doi.org/10.4085/1062-6050-82-19\" target=\"_blank\" rel=\"noopener\">10.4085/1062-6050-82-19<\/a>","<a href=\"https://doi.org/10.11606/issn.2238-6149.v30i2p94-101\" target=\"_blank\" rel=\"noopener\">10.11606/issn.2238-6149.v30i2p94-101<\/a>","<a href=\"https://doi.org/10.1016/j.jphys.2020.11.004\" target=\"_blank\" rel=\"noopener\">10.1016/j.jphys.2020.11.004<\/a>","<a href=\"https://doi.org/10.1016/j.ejogrb.2020.10.005\" target=\"_blank\" rel=\"noopener\">10.1016/j.ejogrb.2020.10.005<\/a>","<a href=\"https://doi.org/10.47197/retos.v38i38.77625\" target=\"_blank\" rel=\"noopener\">10.47197/retos.v38i38.77625<\/a>","<a href=\"https://doi.org/10.23736/s0022-4707.20.10612-1\" target=\"_blank\" rel=\"noopener\">10.23736/s0022-4707.20.10612-1<\/a>","<a href=\"https://doi.org/10.1590/1517-869220202602220003\" target=\"_blank\" rel=\"noopener\">10.1590/1517-869220202602220003<\/a>","<a href=\"https://doi.org/10.1136/bmjopen-2020-039941\" target=\"_blank\" rel=\"noopener\">10.1136/bmjopen-2020-039941<\/a>","<a href=\"https://doi.org/10.1002/nau.24370\" target=\"_blank\" rel=\"noopener\">10.1002/nau.24370<\/a>","<a href=\"https://doi.org/10.23736/s0022-4707.20.10364-5\" target=\"_blank\" rel=\"noopener\">10.23736/s0022-4707.20.10364-5<\/a>","<a href=\"https://doi.org/10.31501/rbcm.v28i1.9995\" target=\"_blank\" rel=\"noopener\">10.31501/rbcm.v28i1.9995<\/a>","<a href=\"https://doi.org/10.6063/motricidade.19014\" target=\"_blank\" rel=\"noopener\">10.6063/motricidade.19014<\/a>","<a href=\"https://doi.org/10.1016/j.ptsp.2020.06.006\" target=\"_blank\" rel=\"noopener\">10.1016/j.ptsp.2020.06.006<\/a>","<a href=\"https://doi.org/10.1590/1980-0037.2020v22e63257\" target=\"_blank\" rel=\"noopener\">10.1590/1980-0037.2020v22e63257<\/a>","<a href=\"https://doi.org/10.22161/ijaers.75.60\" target=\"_blank\" rel=\"noopener\">10.22161/ijaers.75.60<\/a>","<a href=\"https://doi.org/10.1590/0037-8682-0575-2019\" target=\"_blank\" rel=\"noopener\">10.1590/0037-8682-0575-2019<\/a>","<a href=\"https://doi.org/10.1590/1980-5918.032.ao67\" target=\"_blank\" rel=\"noopener\">10.1590/1980-5918.032.ao67<\/a>","<a href=\"https://doi.org/10.1093/toxres/tfaa028\" target=\"_blank\" rel=\"noopener\">10.1093/toxres/tfaa028<\/a>","<a href=\"https://doi.org/10.1007/s00404-020-05770-5\" target=\"_blank\" rel=\"noopener\">10.1007/s00404-020-05770-5<\/a>","<a href=\"https://doi.org/10.1080/14767058.2020.1786049\" target=\"_blank\" rel=\"noopener\">10.1080/14767058.2020.1786049<\/a>","<a href=\"https://doi.org/10.20513/2447-6595.2020v60n1p28-34\" target=\"_blank\" rel=\"noopener\">10.20513/2447-6595.2020v60n1p28-34<\/a>","<a href=\"https://doi.org/10.12662/2317-3076jhbs.v8i1.3438.p1-5.2020\" target=\"_blank\" rel=\"noopener\">10.12662/2317-3076jhbs.v8i1.3438.p1-5.2020<\/a>","<a href=\"https://doi.org/10.1590/s0004-2803.202000000-36\" target=\"_blank\" rel=\"noopener\">10.1590/s0004-2803.202000000-36<\/a>","<a href=\"https://doi.org/10.30574/wjarr.2020.7.1.0254\" target=\"_blank\" rel=\"noopener\">10.30574/wjarr.2020.7.1.0254<\/a>","<a href=\"https://doi.org/10.4322/2526-8910.ctoao1847\" target=\"_blank\" rel=\"noopener\">10.4322/2526-8910.ctoao1847<\/a>","<a href=\"https://doi.org/10.47066/2177-9333.ac20.covid19.009\" target=\"_blank\" rel=\"noopener\">10.47066/2177-9333.ac20.covid19.009<\/a>","<a href=\"https://doi.org/10.1123/japa.2019-0077\" target=\"_blank\" rel=\"noopener\">10.1123/japa.2019-0077<\/a>","<a href=\"https://doi.org/10.1590/1413-81232020252.00972018\" target=\"_blank\" rel=\"noopener\">10.1590/1413-81232020252.00972018<\/a>","<a href=\"https://doi.org/10.1007/s00421-020-04329-1\" target=\"_blank\" rel=\"noopener\">10.1007/s00421-020-04329-1<\/a>","<a href=\"https://doi.org/10.1590/1517-869220202603213840\" target=\"_blank\" rel=\"noopener\">10.1590/1517-869220202603213840<\/a>","<a href=\"https://doi.org/10.1016/j.ejogrb.2020.10.039\" target=\"_blank\" rel=\"noopener\">10.1016/j.ejogrb.2020.10.039<\/a>","<a href=\"https://doi.org/10.5935/1984-0063.20200032\" target=\"_blank\" rel=\"noopener\">10.5935/1984-0063.20200032<\/a>","<a href=\"https://doi.org/10.1016/j.sxmr.2019.06.009\" target=\"_blank\" rel=\"noopener\">10.1016/j.sxmr.2019.06.009<\/a>","<a href=\"https://doi.org/10.1016/j.bjpt.2019.07.006\" target=\"_blank\" rel=\"noopener\">10.1016/j.bjpt.2019.07.006<\/a>","<a href=\"https://doi.org/10.3390/sports8050064\" target=\"_blank\" rel=\"noopener\">10.3390/sports8050064<\/a>","<a href=\"https://doi.org/10.6063/motricidade.16954\" target=\"_blank\" rel=\"noopener\">10.6063/motricidade.16954<\/a>","<a href=\"https://doi.org/10.1590/1413-81232020253.18992018\" target=\"_blank\" rel=\"noopener\">10.1590/1413-81232020253.18992018<\/a>","<a href=\"https://doi.org/10.1016/j.jbmt.2019.05.012\" target=\"_blank\" rel=\"noopener\">10.1016/j.jbmt.2019.05.012<\/a>","<a href=\"https://doi.org/10.1007/s00167-018-5245-3\" target=\"_blank\" rel=\"noopener\">10.1007/s00167-018-5245-3<\/a>","<a href=\"https://doi.org/10.5935/2595-0118.20190069\" target=\"_blank\" rel=\"noopener\">10.5935/2595-0118.20190069<\/a>","<a href=\"https://doi.org/10.1016/j.jcm.2018.11.007\" target=\"_blank\" rel=\"noopener\">10.1016/j.jcm.2018.11.007<\/a>","<a href=\"https://doi.org/10.1590/1809-2950/18036226042019\" target=\"_blank\" rel=\"noopener\">10.1590/1809-2950/18036226042019<\/a>","<a href=\"https://doi.org/10.1097/md.0000000000014644\" target=\"_blank\" rel=\"noopener\">10.1097/md.0000000000014644<\/a>","<a href=\"https://doi.org/10.11606/issn.2317-0190.v26i4a169816\" target=\"_blank\" rel=\"noopener\">10.11606/issn.2317-0190.v26i4a169816<\/a>","<a href=\"https://doi.org/10.33233/fb.v20i6.2790\" target=\"_blank\" rel=\"noopener\">10.33233/fb.v20i6.2790<\/a>","<a href=\"https://doi.org/10.18310/2358-8306.v6n11.a5\" target=\"_blank\" rel=\"noopener\">10.18310/2358-8306.v6n11.a5<\/a>"],["Europe PMC","—","Crossref","Europe PMC","Crossref","Crossref","Europe PMC","Europe PMC","Europe PMC","Europe PMC","Crossref","Crossref","Europe PMC","Europe PMC","Europe PMC","Crossref","—","Europe PMC","Crossref","Europe PMC","Crossref","Europe PMC","Europe PMC","Europe PMC","Crossref","—","Europe PMC","Crossref","—","—","Crossref","Europe PMC","Europe PMC","Europe PMC","Crossref","Crossref","Europe PMC","—","—","Crossref","Europe PMC","Europe PMC","—","Crossref","Europe PMC","Europe PMC","Europe PMC","Europe PMC","Europe PMC","—","Europe PMC","Europe PMC","Europe PMC","—","Europe PMC","Crossref","Europe PMC","Crossref","Crossref","Crossref"],["ODS 3","Resumo indisponível","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","ODS 3","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","ODS 3","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Resumo indisponível","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","ODS 3","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Resumo indisponível","Nenhum ODS identificado","Nenhum ODS identificado","Resumo indisponível","Resumo indisponível","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Resumo indisponível","Resumo indisponível","Nenhum ODS identificado","Nenhum ODS identificado","ODS 1, ODS 3","Resumo indisponível","Nenhum ODS identificado","ODS 5","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Resumo indisponível","ODS 3","Nenhum ODS identificado","Nenhum ODS identificado","Resumo indisponível","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado","Nenhum ODS identificado"]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"Objetivos do Desenvolvimento Sustentável"},{"extend":"csv","text":"CSV","filename":"Objetivos do Desenvolvimento Sustentável"},{"extend":"pdf","text":"PDF","title":"Objetivos do Desenvolvimento Sustentável","filename":"Objetivos do Desenvolvimento Sustentável"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"}},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-1" class="section level2">
+<h2><strong>ODS 1 – Erradicação da pobreza</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-a19cfb7d0521006e8113" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-a19cfb7d0521006e8113">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[["2020"],["RELATIONSHIP BETWEEN VESTIBULAR DYSFUNCTION AND QUALITY OF LIFE IN CLIMACTERIC WOMEN"],["BIBLIOGRÁFICA"],["<a href=\"https://doi.org/10.1590/1413-81232020252.00972018\" target=\"_blank\" rel=\"noopener\">10.1590/1413-81232020252.00972018<\/a>"],["Europe PMC"],["ODS 1, ODS 3"]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 1"},{"extend":"csv","text":"CSV","filename":"ODS 1"},{"extend":"pdf","text":"PDF","title":"ODS 1","filename":"ODS 1"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-2" class="section level2">
+<h2><strong>ODS 2 – Fome zero e agricultura sustentável</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-70488b79957e203fd1fc" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-70488b79957e203fd1fc">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 2"},{"extend":"csv","text":"CSV","filename":"ODS 2"},{"extend":"pdf","text":"PDF","title":"ODS 2","filename":"ODS 2"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-3" class="section level2">
+<h2><strong>ODS 3 – Saúde e bem-estar</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-d4bf58f91eaf8a32a765" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-d4bf58f91eaf8a32a765">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[["2020","2020","2020","2020","2020","2020"],["&lt;P&gt;EFFECTS OF WEARING COMPRESSION STOCKINGS ON EXERCISE PERFORMANCE AND ASSOCIATED INDICATORS: A SYSTEMATIC REVIEW&lt;/P&gt;","ASSESSING PHYSICAL ACTIVITY IN PEOPLE WITH MENTAL ILLNESS: 23-COUNTRY RELIABILITY AND VALIDITY OF THE SIMPLE PHYSICAL ACTIVITY QUESTIONNAIRE (SIMPAQ)","BURNOUT AND QUALITY OF LIFE AMONG CORRECTIONAL OFFICERS IN A WOMEN?S CORRECTIONAL FACILITY","EFFECTS OF A POWER STRENGTH TRAINING USING ELASTIC RESISTANCE EXERCISES ON THE MOTOR AND NON-MOTOR SYMPTOMS IN PATIENTS WITH PARKINSON?S DISEASE H&amp;Y 1-3: STUDY PROTOCOL FOR A RANDOMISED CONTROLLED TRIAL (PARK-BAND STUDY)","RELATIONSHIP BETWEEN VESTIBULAR DYSFUNCTION AND QUALITY OF LIFE IN CLIMACTERIC WOMEN","VALIDAÇÃO DA VERSÃO BRASILEIRA DO WORLD HEALTH ORGANIZATION DISABILITY ASSESSMENT SCHEDULE 2.0 EM INDIVÍDUOS HIV/AIDS"],["BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA","BIBLIOGRÁFICA"],["<a href=\"https://doi.org/10.2147/oajsm.s198809\" target=\"_blank\" rel=\"noopener\">10.2147/oajsm.s198809<\/a>","<a href=\"https://doi.org/10.1186/s12888-020-2473-0\" target=\"_blank\" rel=\"noopener\">10.1186/s12888-020-2473-0<\/a>","<a href=\"https://doi.org/10.47626/1679-4435-2020-561\" target=\"_blank\" rel=\"noopener\">10.47626/1679-4435-2020-561<\/a>","<a href=\"https://doi.org/10.1136/bmjopen-2020-039941\" target=\"_blank\" rel=\"noopener\">10.1136/bmjopen-2020-039941<\/a>","<a href=\"https://doi.org/10.1590/1413-81232020252.00972018\" target=\"_blank\" rel=\"noopener\">10.1590/1413-81232020252.00972018<\/a>","<a href=\"https://doi.org/10.1590/1413-81232020253.18992018\" target=\"_blank\" rel=\"noopener\">10.1590/1413-81232020253.18992018<\/a>"],["Europe PMC","Europe PMC","Europe PMC","Europe PMC","Europe PMC","Europe PMC"],["ODS 3","ODS 3","ODS 3","ODS 3","ODS 1, ODS 3","ODS 3"]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 3"},{"extend":"csv","text":"CSV","filename":"ODS 3"},{"extend":"pdf","text":"PDF","title":"ODS 3","filename":"ODS 3"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-4" class="section level2">
+<h2><strong>ODS 4 – Educação de qualidade</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-11e040ccb368dadd7687" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-11e040ccb368dadd7687">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 4"},{"extend":"csv","text":"CSV","filename":"ODS 4"},{"extend":"pdf","text":"PDF","title":"ODS 4","filename":"ODS 4"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-5" class="section level2">
+<h2><strong>ODS 5 – Igualdade de gênero</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-06b9d76f7176877d541b" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-06b9d76f7176877d541b">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[["2020"],["RESPONSIVENESS OF PELVIC FLOOR DISTRESS INVENTORY (PFDI-20) AND PELVIC FLOOR IMPACT QUESTIONNAIRE (PFIQ-7) AFTER PELVIC FLOOR MUSCLE TRAINING IN WOMEN WITH STRESS AND MIXED URINARY INCONTINENCE"],["BIBLIOGRÁFICA"],["<a href=\"https://doi.org/10.1016/j.ejogrb.2020.10.039\" target=\"_blank\" rel=\"noopener\">10.1016/j.ejogrb.2020.10.039<\/a>"],["Europe PMC"],["ODS 5"]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 5"},{"extend":"csv","text":"CSV","filename":"ODS 5"},{"extend":"pdf","text":"PDF","title":"ODS 5","filename":"ODS 5"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-6" class="section level2">
+<h2><strong>ODS 6 – Água potável e saneamento</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-f4f322d1b307b0f0628f" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-f4f322d1b307b0f0628f">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 6"},{"extend":"csv","text":"CSV","filename":"ODS 6"},{"extend":"pdf","text":"PDF","title":"ODS 6","filename":"ODS 6"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-7" class="section level2">
+<h2><strong>ODS 7 – Energia limpa e acessível</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-7de327cfa2c9c05d0b88" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-7de327cfa2c9c05d0b88">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 7"},{"extend":"csv","text":"CSV","filename":"ODS 7"},{"extend":"pdf","text":"PDF","title":"ODS 7","filename":"ODS 7"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-8" class="section level2">
+<h2><strong>ODS 8 – Trabalho decente e crescimento
+econômico</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-105e37a749d81fb64394" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-105e37a749d81fb64394">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 8"},{"extend":"csv","text":"CSV","filename":"ODS 8"},{"extend":"pdf","text":"PDF","title":"ODS 8","filename":"ODS 8"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-9" class="section level2">
+<h2><strong>ODS 9 – Indústria, inovação e infraestrutura</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-7b1519d2beb9d60f80a3" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-7b1519d2beb9d60f80a3">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 9"},{"extend":"csv","text":"CSV","filename":"ODS 9"},{"extend":"pdf","text":"PDF","title":"ODS 9","filename":"ODS 9"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-10" class="section level2">
+<h2><strong>ODS 10 – Redução das desigualdades</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-c06b482d526c0cae9a29" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-c06b482d526c0cae9a29">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 10"},{"extend":"csv","text":"CSV","filename":"ODS 10"},{"extend":"pdf","text":"PDF","title":"ODS 10","filename":"ODS 10"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-11" class="section level2">
+<h2><strong>ODS 11 – Cidades e comunidades sustentáveis</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-8cc33b37adcb6f32cd41" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-8cc33b37adcb6f32cd41">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 11"},{"extend":"csv","text":"CSV","filename":"ODS 11"},{"extend":"pdf","text":"PDF","title":"ODS 11","filename":"ODS 11"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-12" class="section level2">
+<h2><strong>ODS 12 – Consumo e produção responsáveis</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-81809ba56f6ffeb3350d" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-81809ba56f6ffeb3350d">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 12"},{"extend":"csv","text":"CSV","filename":"ODS 12"},{"extend":"pdf","text":"PDF","title":"ODS 12","filename":"ODS 12"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-13" class="section level2">
+<h2><strong>ODS 13 – Ação contra a mudança global do clima</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-20a9f5012e034bc4038c" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-20a9f5012e034bc4038c">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 13"},{"extend":"csv","text":"CSV","filename":"ODS 13"},{"extend":"pdf","text":"PDF","title":"ODS 13","filename":"ODS 13"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-14" class="section level2">
+<h2><strong>ODS 14 – Vida na água</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-1d94ca5ab0d2df591ff2" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-1d94ca5ab0d2df591ff2">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 14"},{"extend":"csv","text":"CSV","filename":"ODS 14"},{"extend":"pdf","text":"PDF","title":"ODS 14","filename":"ODS 14"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-15" class="section level2">
+<h2><strong>ODS 15 – Vida terrestre</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-481aaa28bfb37f8dca44" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-481aaa28bfb37f8dca44">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 15"},{"extend":"csv","text":"CSV","filename":"ODS 15"},{"extend":"pdf","text":"PDF","title":"ODS 15","filename":"ODS 15"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-16" class="section level2">
+<h2><strong>ODS 16 – Paz, justiça e instituições eficazes</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-6aa0cf10d563748d14a4" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-6aa0cf10d563748d14a4">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 16"},{"extend":"csv","text":"CSV","filename":"ODS 16"},{"extend":"pdf","text":"PDF","title":"ODS 16","filename":"ODS 16"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+<div id="ods-17" class="section level2">
+<h2><strong>ODS 17 – Parcerias e meios de implementação</strong></h2>
+<hr style="height:2px;border-width:0;color:black;background-color:black">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-39831dca35fd51cb55ae" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-39831dca35fd51cb55ae">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>13/12/2026<\/caption>","data":[[],[],[],[],[],[]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano<\/th>\n      <th>Título<\/th>\n      <th>Tipo<\/th>\n      <th>DOI<\/th>\n      <th>Fonte<\/th>\n      <th>ODS<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"ODS 17"},{"extend":"csv","text":"CSV","filename":"ODS 17"},{"extend":"pdf","text":"PDF","title":"ODS 17","filename":"ODS 17"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"},"emptyTable":"Nenhuma produção identificada entre os resumos analisados."},"columnDefs":[{"name":"Ano","targets":0},{"name":"Título","targets":1},{"name":"Tipo","targets":2},{"name":"DOI","targets":3},{"name":"Fonte","targets":4},{"name":"ODS","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<p><strong>Fontes</strong>: <a
+href="https://sucupira.capes.gov.br"><strong>Plataforma
+Sucupira</strong></a>, <a href="https://europepmc.org/"><strong>Europe
+PMC</strong></a>, <a
+href="https://www.crossref.org/"><strong>Crossref</strong></a> e <a
+href="https://journal.r-project.org/articles/RJ-2024-005/"><strong>text2sdg</strong></a></p>
+<p><br><a style="float:right" href="#top"><b>Início  </b>
+<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
+</a><br></p>
+<p><br></p>
+</div>
+
+<!--script for generating HORIZONTAL LINE-->
+<hr style="height:10px;border-width:0;color:black;background-color:black">
+
+<br>
+
+<div style="text-align: center; vertical-align: baseline">
+  <p>Copyright &copy; 2021-<script type="text/javascript">document.write( new Date().getFullYear() );</script> Arthur de Sá Ferreira, DSc. Todos os direitos reservados. Última atualização em <span id="datetime"></span><script>var dt = new Date().toLocaleDateString(); document.getElementById("datetime").innerHTML=dt.toLocaleString();</script>.<p/></div>
+
+<div style="text-align: center; vertical-align: baseline;">
+  <p><b>Observatório</b> por <a id="cy-effective-orcid-url" class="underline" href="https://orcid.org/0000-0001-7014-2002" target="orcid.widget" rel="me noopener noreferrer" style="vertical-align: baseline;"> <img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width: 1em; margin-inline-start: 0.5em" alt="ORCID iD icon"/> Arthur de Sá Ferreira</a> está licenciado sob <a rel="license" data-spdx="Apache-2.0" href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a></p>
+</div>
+
+<div style="text-align: center; vertical-align: baseline;">
+  <img style="vertical-align: center" width="1.5%" src="https://raw.githubusercontent.com/rstudio/hex-stickers/main/thumbs/RStudio.png"> Desenvolvido em <a href="https://www.rstudio.com/" target="_blank">RStudio</a> usando <a href="https://rmarkdown.rstudio.com" target="_blank">R Markdown</a>
+</div>
+
+<br>
+
+<!--print ZENODO citation-->
+<div style="text-align: center; vertical-align: baseline;">
+<a href="https://doi.org/10.5281/zenodo.8322622"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.8322622.svg" alt="DOI"></a>
+</div>
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2,h3",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = true;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>
