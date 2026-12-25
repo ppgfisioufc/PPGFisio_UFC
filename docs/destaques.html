@@ -13,7 +13,7 @@
 
 <title>Destaques</title>
 
-<script src="site_libs/header-attrs-2.32/header-attrs.js"></script>
+<script src="site_libs/header-attrs-2.33/header-attrs.js"></script>
 <script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <link href="site_libs/bootstrap-3.3.5/css/flatly.min.css" rel="stylesheet" />
@@ -29,6 +29,7 @@
        h6 {font-size: 12px;}
        code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
        pre:not([class]) { background-color: white }</style>
+<link href="site_libs/jqueryui-1.13.2/jquery-ui.min.css" rel="stylesheet" />
 <script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
 <link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
 <script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
@@ -46,27 +47,6 @@
 <meta property="og:image" content="https://ppgfisioufc.github.io/PPGFisio_UFC/observatorio.png" />
 <meta name="twitter:image" content="https://ppgfisioufc.github.io/PPGFisio_UFC/observatorio.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<link href="site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet" />
-<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
-<link href="site_libs/datatables-css-0.0.0/datatables-crosstalk.css" rel="stylesheet" />
-<script src="site_libs/datatables-binding-0.34.0/datatables.js"></script>
-<link href="site_libs/dt-core-1.13.6/css/jquery.dataTables.min.css" rel="stylesheet" />
-<link href="site_libs/dt-core-1.13.6/css/jquery.dataTables.extra.css" rel="stylesheet" />
-<script src="site_libs/dt-core-1.13.6/js/jquery.dataTables.min.js"></script>
-<script src="site_libs/pdfmake-1.13.6/pdfmake.js"></script>
-<script src="site_libs/pdfmake-1.13.6/vfs_fonts.js"></script>
-<link href="site_libs/dt-ext-buttons-1.13.6/css/buttons.dataTables.min.css" rel="stylesheet" />
-<script src="site_libs/dt-ext-buttons-1.13.6/js/dataTables.buttons.min.js"></script>
-<script src="site_libs/dt-ext-buttons-1.13.6/js/buttons.html5.min.js"></script>
-<script src="site_libs/dt-ext-buttons-1.13.6/js/buttons.colVis.min.js"></script>
-<script src="site_libs/dt-ext-buttons-1.13.6/js/buttons.print.min.js"></script>
-<link href="site_libs/dt-ext-responsive-1.13.6/css/responsive.dataTables.min.css" rel="stylesheet" />
-<script src="site_libs/dt-ext-responsive-1.13.6/js/dataTables.responsive.min.js"></script>
-<link href="site_libs/dt-plugin-searchhighlight-1.13.6/source.css" rel="stylesheet" />
-<script src="site_libs/dt-plugin-searchhighlight-1.13.6/jquery.highlight.js"></script>
-<script src="site_libs/dt-plugin-searchhighlight-1.13.6/source.min.js"></script>
-<link href="site_libs/crosstalk-1.2.2/css/crosstalk.min.css" rel="stylesheet" />
-<script src="site_libs/crosstalk-1.2.2/js/crosstalk.min.js"></script>
 <link href="site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet" />
 <link href="site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet" />
 <link rel="shortcut icon" href="favicon_io/android-chrome-192x192.png" sizes="192x192" type="image/png">
@@ -362,7 +342,9 @@ div.tocify {
 <div class="navbar navbar-default  navbar-fixed-top" role="navigation">
   <div class="container">
     <div class="navbar-header">
-      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse"
+              data-target="#navbar" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false"
+              aria-label="Toggle navigation">
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
@@ -384,7 +366,7 @@ div.tocify {
      
     <span class="caret"></span>
   </a>
-  <ul class="dropdown-menu" role="menu">
+  <ul class="dropdown-menu">
     <li>
       <a href="programa.html">-Programa-</a>
     </li>
@@ -450,7 +432,7 @@ div.tocify {
      
     <span class="caret"></span>
   </a>
-  <ul class="dropdown-menu" role="menu">
+  <ul class="dropdown-menu">
     <li>
       <a href="pessoas.html">-Pessoas-</a>
     </li>
@@ -492,7 +474,7 @@ div.tocify {
      
     <span class="caret"></span>
   </a>
-  <ul class="dropdown-menu" role="menu">
+  <ul class="dropdown-menu">
     <li>
       <a href="repositorio.html">-Teses e dissertações-</a>
     </li>
@@ -513,7 +495,7 @@ div.tocify {
      
     <span class="caret"></span>
   </a>
-  <ul class="dropdown-menu" role="menu">
+  <ul class="dropdown-menu">
     <li>
       <a href="bibliografica.html">-Bibliográfica-</a>
     </li>
@@ -546,7 +528,7 @@ div.tocify {
      
     <span class="caret"></span>
   </a>
-  <ul class="dropdown-menu" role="menu">
+  <ul class="dropdown-menu">
     <li>
       <a href="tecnica.html">-Técnica-</a>
     </li>
@@ -606,7 +588,7 @@ div.tocify {
      
     <span class="caret"></span>
   </a>
-  <ul class="dropdown-menu" role="menu">
+  <ul class="dropdown-menu">
     <li>
       <a href="destaques.html">-Destaques-</a>
     </li>
@@ -642,7 +624,7 @@ div.tocify {
      
     <span class="caret"></span>
   </a>
-  <ul class="dropdown-menu" role="menu">
+  <ul class="dropdown-menu">
     <li>
       <a href="impactos.html">-Impactos-</a>
     </li>
@@ -669,7 +651,7 @@ div.tocify {
      
     <span class="caret"></span>
   </a>
-  <ul class="dropdown-menu" role="menu">
+  <ul class="dropdown-menu">
     <li>
       <a href="ods.html">-ODS-</a>
     </li>
@@ -738,7 +720,7 @@ div.tocify {
      
     <span class="caret"></span>
   </a>
-  <ul class="dropdown-menu" role="menu">
+  <ul class="dropdown-menu">
     <li>
       <a href="autoavaliacao-2025-2028.html">2025-2028</a>
     </li>
@@ -762,7 +744,7 @@ div.tocify {
      
     <span class="caret"></span>
   </a>
-  <ul class="dropdown-menu" role="menu">
+  <ul class="dropdown-menu">
     <li>
       <a href="consolidado.pdf">
         <span class="fa fa-file-pdf"></span>
@@ -817,7 +799,7 @@ div.tocify {
      
     <span class="caret"></span>
   </a>
-  <ul class="dropdown-menu" role="menu">
+  <ul class="dropdown-menu">
     <li>
       <a href="mailto:ppgfisio@ufc.br">
         <span class="fa fa-envelope"></span>
@@ -944,11 +926,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Sharma S, Pathak A, Parker R, et al. How Low Back Pain is Managed—A
-Mixed-Methods Study in 32 Countries. Part 2 of Low Back Pain in Low- and
-Middle-Income Countries Series. , org. Journal of Orthopaedic &amp;
-Sports Physical Therapy. 2024;54(8):560–572.
-doi:<a href="https://doi.org/10.2519/jospt.2024.12406" target="_blank">10.2519/jospt.2024.12406</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.2519/jospt.2024.12406"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.2519/jospt.2024.12406" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.2519/jospt.2024.12406" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -991,11 +969,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Murakawa YAB, Nunes ACL, Franco KFM, de Queiroz JHM, Bezerra MA,
-Oliveira RRd. Psychological factors show limited association with the
-severity of Achilles tendinopathy. , org. Physical Therapy in Sport.
-2024;67:118–124.
-doi:<a href="https://doi.org/10.1016/j.ptsp.2024.04.004" target="_blank">10.1016/j.ptsp.2024.04.004</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.ptsp.2024.04.004"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.ptsp.2024.04.004" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.ptsp.2024.04.004" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1038,11 +1012,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Tatmatsu-Rocha JC, Mendes-Costa LS. Inflammatory markers, oxidative
-stress, and mitochondrial dynamics: Repercussions on coronary artery
-disease in diabetes. , org. World Journal of Diabetes.
-2024;15(9):1853–1857.
-doi:<a href="https://doi.org/10.4239/wjd.v15.i9.1853" target="_blank">10.4239/wjd.v15.i9.1853</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.4239/wjd.v15.i9.1853"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.4239/wjd.v15.i9.1853" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.4239/wjd.v15.i9.1853" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1085,12 +1055,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Hatakeyama BA, Camargo BIA, Santos VS, et al. Corrigendum to
-Prevalence of disabling musculoskeletal pain in children and adolescents
-in Brazil: Across-sectional study [Brazilian Journal of Physical Therapy
-28 (2024) 100593]. , org. Brazilian Journal of Physical Therapy.
-2024;28(3):101076.
-doi:<a href="https://doi.org/10.1016/j.bjpt.2024.101076" target="_blank">10.1016/j.bjpt.2024.101076</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.bjpt.2024.101076"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.bjpt.2024.101076" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.bjpt.2024.101076" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1133,11 +1098,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Santos VS, de Melo do Espirito Santo C, Castro e Silva TF, et
-al. Costs of Disabling Musculoskeletal Pain in Children and Adolescents:
-A Cost-of-Illness Prospective Cohort Study. , org. Journal of
-Orthopaedic &amp; Sports Physical Therapy. 2024;54(12):766–775.
-doi:<a href="https://doi.org/10.2519/jospt.2024.12735" target="_blank">10.2519/jospt.2024.12735</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.2519/jospt.2024.12735"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.2519/jospt.2024.12735" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.2519/jospt.2024.12735" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1180,11 +1141,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Ferracioli-Gama MdC, Martins JDN, Pellegrini AM, Hiraga CY. Effect
-of verbal cues on the coupling and stability of anti-phase bimanual
-coordination pattern in children with probable developmental
-coordination disorder. , org. Human Movement Science. 2024;94:103183.
-doi:<a href="https://doi.org/10.1016/j.humov.2024.103183" target="_blank">10.1016/j.humov.2024.103183</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.humov.2024.103183"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.humov.2024.103183" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.humov.2024.103183" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1227,12 +1184,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Jesus-Moraleida FR, Celedonio VR, de Paula Lima PO, Lima Nunes
-AC. Fear of movement interacts with trunk mobility, and pain intensity
-to predict disability in patients with chronic low back pain: a
-classification and regression tree (CART) analysis. , org. Physiotherapy
-Theory and Practice. 2024;41(7):1388–1396.
-doi:<a href="https://doi.org/10.1080/09593985.2024.2427273" target="_blank">10.1080/09593985.2024.2427273</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1080/09593985.2024.2427273"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1080/09593985.2024.2427273" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1080/09593985.2024.2427273" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1311,11 +1263,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Viana SMdNR, de Bruin VMS, Vasconcelos RS, Nogueira ANC, Mesquita R,
-de Bruin PFC. Melatonin supplementation enhances pulmonary
-rehabilitation outcomes in COPD: a randomized, double-blind,
-placebo-controlled study. , org. Respiratory Medicine. 2023;220:107441.
-doi:<a href="https://doi.org/10.1016/j.rmed.2023.107441" target="_blank">10.1016/j.rmed.2023.107441</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.rmed.2023.107441"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.rmed.2023.107441" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.rmed.2023.107441" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1358,12 +1306,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Lourenco MV, Borelli WV, Duran‐Aniotz C, Zimmer ER, de Castro SS.
-Promoting diversity and overcoming publication barriers in Latin
-American neuroscience and Alzheimer’s disease research: A call to
-action. , org. Alzheimer’s &amp; Dementia: Translational Research &amp;
-Clinical Interventions. 2023;9(1).
-doi:<a href="https://doi.org/10.1002/trc2.12378" target="_blank">10.1002/trc2.12378</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1002/trc2.12378"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1002/trc2.12378" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1002/trc2.12378" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1406,11 +1349,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Murray FS, Costa N, Jesus‐Moraleida F, Meziat‐Filho N. What are
-Brazilian orthopaedists’ views on the diagnosis and treatment of
-patients with chronic nonspecific low back pain? A qualitative
-investigation. , org. Musculoskeletal Care. 2023;21(4):1036–1044.
-doi:<a href="https://doi.org/10.1002/msc.1778" target="_blank">10.1002/msc.1778</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1002/msc.1778"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1002/msc.1778" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1002/msc.1778" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1453,10 +1392,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Hayden JA, Ogilvie R, Kashif S, et al. Exercise treatments for
-chronic low back pain: a network meta-analysis. , org. Cochrane Database
-of Systematic Reviews. 2023;2023(6).
-doi:<a href="https://doi.org/10.1002/14651858.cd015608" target="_blank">10.1002/14651858.cd015608</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1002/14651858.cd015608"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1002/14651858.cd015608" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1002/14651858.cd015608" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1499,12 +1435,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Queiroz JHM, Frota JP, dos Reis FA, de Oliveira RR. Development
-and Predictive Validation of the Brazilian Adductor Performance Test for
-Estimating the Chance of Hip Adductor Injuries in Elite Soccer Athletes.
-, org. International Journal of Sports Physiology and Performance.
-2023;18(6):653–659.
-doi:<a href="https://doi.org/10.1123/ijspp.2022-0306" target="_blank">10.1123/ijspp.2022-0306</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1123/ijspp.2022-0306"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1123/ijspp.2022-0306" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1123/ijspp.2022-0306" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1547,10 +1478,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Queiros VS, Rolnick N, Sabag A, et al. Acute Responses in Blood
-Flow Restriction Low-intensity Aerobic Training: A Meta-analysis. , org.
-International Journal of Sports Medicine. 2023;44(08):545–557.
-doi:<a href="https://doi.org/10.1055/a-2038-3635" target="_blank">10.1055/a-2038-3635</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1055/a-2038-3635"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1055/a-2038-3635" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1055/a-2038-3635" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1593,12 +1521,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Queiroz JHM, Murakawa YAB, de Castro SS, Almeida GPL, de Oliveira
-RR. Biopsychosocial Model Domains in Clinical Practice Guidelines for
-Return to Sport After ACL Injury: Systematic Review Using the AGREE II
-Checklist. , org. Sports Health: A Multidisciplinary Approach.
-2022;15(2):165–175.
-doi:<a href="https://doi.org/10.1177/19417381221094582" target="_blank">10.1177/19417381221094582</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1177/19417381221094582"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1177/19417381221094582" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1177/19417381221094582" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1641,11 +1564,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Oliveira NT, Lopez P, Severo-Silveira L, Almeida GPL, Baroni BM.
-Dose-response effect of lower limb resistance training volume on pain
-and function of women with patellofemoral pain: A systematic review and
-meta-regression. , org. Physical Therapy in Sport. 2023;63:95–103.
-doi:<a href="https://doi.org/10.1016/j.ptsp.2023.07.006" target="_blank">10.1016/j.ptsp.2023.07.006</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.ptsp.2023.07.006"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.ptsp.2023.07.006" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.ptsp.2023.07.006" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1688,11 +1607,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Valente HG, Oliveira RRd, Baroni BM. How are hamstring strain
-injuries managed in elite men’s football clubs? A survey with 62
-Brazilian physical therapists. , org. Physical Therapy in Sport.
-2023;61:73–81.
-doi:<a href="https://doi.org/10.1016/j.ptsp.2023.03.001" target="_blank">10.1016/j.ptsp.2023.03.001</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.ptsp.2023.03.001"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.ptsp.2023.03.001" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.ptsp.2023.03.001" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1735,11 +1650,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Araújo Morais L, Cipriano G, Martins WR, Chiappa GR, Formiga MF,
-Cipriano GFB. Inspiratory muscle training on quality of life in
-individuals with spinal cord injury: A systematic review and
-meta-analysis. , org. Spinal Cord. 2023;61(7):359–367.
-doi:<a href="https://doi.org/10.1038/s41393-023-00906-1" target="_blank">10.1038/s41393-023-00906-1</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1038/s41393-023-00906-1"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1038/s41393-023-00906-1" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1038/s41393-023-00906-1" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1818,11 +1729,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Albano TR, Sousa EBV, Silva ALM, et al. Clinimetric properties of
-the knee extension prone test (KEPT): A new method to assess knee
-hyperextension deficit. , org. Journal of Bodywork and Movement
-Therapies. 2022;31:146–152.
-doi:<a href="https://doi.org/10.1016/j.jbmt.2022.04.002" target="_blank">10.1016/j.jbmt.2022.04.002</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.jbmt.2022.04.002"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.jbmt.2022.04.002" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.jbmt.2022.04.002" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1865,11 +1772,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Bittencourt NFN, Oliveira RRd, Vaz RdPM, Silva RS, Mendonça LDM.
-Preventive effect of tailored exercises on patellar tendinopathy in
-elite youth athletes: A cohort study. , org. Physical Therapy in Sport.
-2022;53:60–66.
-doi:<a href="https://doi.org/10.1016/j.ptsp.2021.11.006" target="_blank">10.1016/j.ptsp.2021.11.006</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.ptsp.2021.11.006"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.ptsp.2021.11.006" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.ptsp.2021.11.006" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1912,11 +1815,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Leite LC, Carvalho L, Queiroz DMd, et al. Can the post-COVID-19
-functional status scale discriminate between patients with different
-levels of fatigue, quality of life and functional performance? , org.
-Pulmonology. 2022;28(3):220–223.
-doi:<a href="https://doi.org/10.1016/j.pulmoe.2022.01.001" target="_blank">10.1016/j.pulmoe.2022.01.001</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.pulmoe.2022.01.001"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.pulmoe.2022.01.001" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.pulmoe.2022.01.001" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -1959,11 +1858,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Furlanetto KC, Correia NS, Mesquita R, et al. Reference Values for 7
-Different Protocols of Simple Functional Tests: A Multicenter Study. ,
-org. Archives of Physical Medicine and Rehabilitation.
-2022;103(1):20–28.
-doi:<a href="https://doi.org/10.1016/j.apmr.2021.08.009" target="_blank">10.1016/j.apmr.2021.08.009</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.apmr.2021.08.009"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.apmr.2021.08.009" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.apmr.2021.08.009" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2006,11 +1901,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Mendes NS, Malaguti C, dos Anjos Sena L, et al. Spirituality and
-religiosity are associated with physical and psychological status in
-patients with chronic obstructive pulmonary disease. , org. Journal of
-Clinical Nursing. 2021;31(5-6):669–678.
-doi:<a href="https://doi.org/10.1111/jocn.15926" target="_blank">10.1111/jocn.15926</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1111/jocn.15926"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1111/jocn.15926" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1111/jocn.15926" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2053,12 +1944,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Albano TR, Lima PODP, Rodrigues CAS, Melo AKP, Tavares MLA, Almeida
-GPL. Measurement properties of the Brazilian Portuguese anterior
-cruciate ligament - return to sport after injury (ACL-RSI) scale short
-version after anterior cruciate ligament reconstruction. , org.
-Brazilian Journal of Physical Therapy. 2022;26(4):100421.
-doi:<a href="https://doi.org/10.1016/j.bjpt.2022.100421" target="_blank">10.1016/j.bjpt.2022.100421</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.bjpt.2022.100421"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.bjpt.2022.100421" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.bjpt.2022.100421" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2101,11 +1987,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Lino JA, C. G. Frota LG, V. Abdon AP, Cavalheri V, Mont’Alverne DGB,
-Mesquita R. Sleep quality and associated factors amongst Brazilian
-physiotherapists during the COVID-19 pandemic. , org. Physiotherapy
-Theory and Practice. 2021;38(13):2612–2620.
-doi:<a href="https://doi.org/10.1080/09593985.2021.1965271" target="_blank">10.1080/09593985.2021.1965271</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1080/09593985.2021.1965271"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1080/09593985.2021.1965271" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1080/09593985.2021.1965271" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2148,12 +2030,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Mesquita R, da Silva GPF, do Nascimento FAB, et al. Religiosity and
-Religious Coping in Patients with COPD: A Cross-Sectional Comparison
-Between Brazil and the Netherlands and Associations with Physical and
-Psychological Health. , org. Journal of Religion and Health.
-2021;61(5):4039–4050.
-doi:<a href="https://doi.org/10.1007/s10943-021-01341-3" target="_blank">10.1007/s10943-021-01341-3</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1007/s10943-021-01341-3"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s10943-021-01341-3" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s10943-021-01341-3" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2196,10 +2073,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Rosa SdSRF, da Silva AKA, dos Santos CR, et al. Effects of vaccine
-registration on disease prophylaxis: a systematic review. , org.
-BioMedical Engineering OnLine. 2022;21(1).
-doi:<a href="https://doi.org/10.1186/s12938-022-01053-z" target="_blank">10.1186/s12938-022-01053-z</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s12938-022-01053-z"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s12938-022-01053-z" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s12938-022-01053-z" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2242,11 +2116,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>do Nascimento RA, Vieira MCA, Fernandes J, et al. Exploring the
-relationships between anthropometric indices of adiposity and physical
-performance in middle-aged and older Brazilian women: a canonical
-correlation analysis. , org. Epidemiology and Health. 2022;44:e2022074.
-doi:<a href="https://doi.org/10.4178/epih.e2022074" target="_blank">10.4178/epih.e2022074</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.4178/epih.e2022074"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.4178/epih.e2022074" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.4178/epih.e2022074" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2325,11 +2195,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Almeida GPL, Monteiro IO, Dantas RGdO, Tavares MLA, Lima POdP.
-Reliability, validity and responsiveness of the Step Up and Down (StUD)
-test for individuals with symptomatic knee osteoarthritis. , org.
-Musculoskeletal Science and Practice. 2021;56:102454.
-doi:<a href="https://doi.org/10.1016/j.msksp.2021.102454" target="_blank">10.1016/j.msksp.2021.102454</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.msksp.2021.102454"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.msksp.2021.102454" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.msksp.2021.102454" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2372,103 +2238,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Fontenele MQS, Moreira MA, de Moura ACR, de Figueiredo VB, Driusso
-P, Nascimento SL. Pelvic floor dysfunction distress is correlated with
-quality of life, but not with muscle function. , org. Archives of
-Gynecology and Obstetrics. 2020;303(1):143–149.
-doi:<a href="https://doi.org/10.1007/s00404-020-05770-5" target="_blank">10.1007/s00404-020-05770-5</a><br>
-<div style="vertical-align: middle; display: inline-block;">
-<nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1007/s00404-020-05770-5"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s00404-020-05770-5" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s00404-020-05770-5" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
-Qualis
-<br>?</a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" href="https://www.scimagojr.com/journalsearch.php?q=30082&amp;tip=sid&amp;exact=no" target="_blank" title="SCImago Journal &amp; Country Rank"><img border="0" height="64px;" src="https://www.scimagojr.com/journal_img.php?id=30082" alt="SCImago Journal &amp; Country Rank"  /></a><a href="https://www.scopus.com/sourceid/28773?dgcid=sc_widget_citescore" style="text-decoration:none; color:#505050;">
-<div
-style="height:100px; width:120px; font-family:Arial, Verdana, helvetica, sans-serif; background-color:#ffffff; display:inline-block;">
-<div style="padding:0px16p;">
-<div style="padding-top:3px; line-height:1;">
-<div style="float:left; font-size:28px;">
-<span id="citescoreVal"
-style="letter-spacing:-2px; display:inline-block; padding-top:7px; line-height:.75;">4.8</span>
-</div>
-<div
-style="float:right; font-size:14px; padding-top:3px; text-align: right;">
-<span id="citescoreYearVal" style="display:block;">2025</span>CiteScore
-</div>
-</div>
-<div style="clear:both;">
-
-</div>
-<div style="padding-top:3px;">
-<div style="height:4px; background-color:#DCDCDC;">
-<div id="percentActBar" style="height:4px; background-color:#007398;">
- 
-</div>
-</div>
-<div style="font-size:11px;">
-<span id="citescorePerVal">?th percentile</span>
-</div>
-</div>
-<div style="font-size:12px; text-align:right;">
-Powered by
- <span><img alt="Scopus" style="width:50px; height:15px;" src="https://www.scopus.com/static/images/scopusLogoOrange.svg"></span>
-</div>
-</div>
-</div>
-</a></nobr>
-</div>
-</td>
-</tr>
-<tr>
-<td valign="top;">
-<br>De Jesus K, De Jesus K, Gonçalves P, et al. Lateral kinetic
-proficiency and asymmetry in backstroke start performed with horizontal
-and vertical handgrips. , org. Sports Biomechanics. 2018;20(1):71–85.
-doi:<a href="https://doi.org/10.1080/14763141.2018.1522368" target="_blank">10.1080/14763141.2018.1522368</a><br>
-<div style="vertical-align: middle; display: inline-block;">
-<nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1080/14763141.2018.1522368"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1080/14763141.2018.1522368" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1080/14763141.2018.1522368" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
-Qualis
-<br>?</a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" href="https://www.scimagojr.com/journalsearch.php?q=21076&amp;tip=sid&amp;exact=no" target="_blank" title="SCImago Journal &amp; Country Rank"><img border="0" height="64px;" src="https://www.scimagojr.com/journal_img.php?id=21076" alt="SCImago Journal &amp; Country Rank"  /></a><a href="https://www.scopus.com/sourceid/28773?dgcid=sc_widget_citescore" style="text-decoration:none; color:#505050;">
-<div
-style="height:100px; width:120px; font-family:Arial, Verdana, helvetica, sans-serif; background-color:#ffffff; display:inline-block;">
-<div style="padding:0px16p;">
-<div style="padding-top:3px; line-height:1;">
-<div style="float:left; font-size:28px;">
-<span id="citescoreVal"
-style="letter-spacing:-2px; display:inline-block; padding-top:7px; line-height:.75;">6.1</span>
-</div>
-<div
-style="float:right; font-size:14px; padding-top:3px; text-align: right;">
-<span id="citescoreYearVal" style="display:block;">2025</span>CiteScore
-</div>
-</div>
-<div style="clear:both;">
-
-</div>
-<div style="padding-top:3px;">
-<div style="height:4px; background-color:#DCDCDC;">
-<div id="percentActBar" style="height:4px; background-color:#007398;">
- 
-</div>
-</div>
-<div style="font-size:11px;">
-<span id="citescorePerVal">?th percentile</span>
-</div>
-</div>
-<div style="font-size:12px; text-align:right;">
-Powered by
- <span><img alt="Scopus" style="width:50px; height:15px;" src="https://www.scopus.com/static/images/scopusLogoOrange.svg"></span>
-</div>
-</div>
-</div>
-</a></nobr>
-</div>
-</td>
-</tr>
-<tr>
-<td valign="top;">
-<br>Spina G, Casale P, Albert PS, et al. Nighttime features derived from
-topic models for classification of patients with COPD. , org. Computers
-in Biology and Medicine. 2021;132:104322.
-doi:<a href="https://doi.org/10.1016/j.compbiomed.2021.104322" target="_blank">10.1016/j.compbiomed.2021.104322</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.compbiomed.2021.104322"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.compbiomed.2021.104322" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.compbiomed.2021.104322" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2511,11 +2281,93 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Barbosa JMM, de Amorim JSC, de Jesus‐Moraleida FR, et al. Urinary
-symptoms in older people with low back pain: Prevalence, clinical, and
-functional factors associated. , org. Neurourology and Urodynamics.
-2021;40(8):1999–2007.
-doi:<a href="https://doi.org/10.1002/nau.24782" target="_blank">10.1002/nau.24782</a><br>
+<br><br>
+<div style="vertical-align: middle; display: inline-block;">
+<nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1007/s00404-020-05770-5"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s00404-020-05770-5" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s00404-020-05770-5" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
+Qualis
+<br>?</a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" href="https://www.scimagojr.com/journalsearch.php?q=30082&amp;tip=sid&amp;exact=no" target="_blank" title="SCImago Journal &amp; Country Rank"><img border="0" height="64px;" src="https://www.scimagojr.com/journal_img.php?id=30082" alt="SCImago Journal &amp; Country Rank"  /></a><a href="https://www.scopus.com/sourceid/28773?dgcid=sc_widget_citescore" style="text-decoration:none; color:#505050;">
+<div
+style="height:100px; width:120px; font-family:Arial, Verdana, helvetica, sans-serif; background-color:#ffffff; display:inline-block;">
+<div style="padding:0px16p;">
+<div style="padding-top:3px; line-height:1;">
+<div style="float:left; font-size:28px;">
+<span id="citescoreVal"
+style="letter-spacing:-2px; display:inline-block; padding-top:7px; line-height:.75;">4.8</span>
+</div>
+<div
+style="float:right; font-size:14px; padding-top:3px; text-align: right;">
+<span id="citescoreYearVal" style="display:block;">2025</span>CiteScore
+</div>
+</div>
+<div style="clear:both;">
+
+</div>
+<div style="padding-top:3px;">
+<div style="height:4px; background-color:#DCDCDC;">
+<div id="percentActBar" style="height:4px; background-color:#007398;">
+ 
+</div>
+</div>
+<div style="font-size:11px;">
+<span id="citescorePerVal">?th percentile</span>
+</div>
+</div>
+<div style="font-size:12px; text-align:right;">
+Powered by
+ <span><img alt="Scopus" style="width:50px; height:15px;" src="https://www.scopus.com/static/images/scopusLogoOrange.svg"></span>
+</div>
+</div>
+</div>
+</a></nobr>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top;">
+<br><br>
+<div style="vertical-align: middle; display: inline-block;">
+<nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1080/14763141.2018.1522368"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1080/14763141.2018.1522368" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1080/14763141.2018.1522368" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
+Qualis
+<br>?</a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" href="https://www.scimagojr.com/journalsearch.php?q=21076&amp;tip=sid&amp;exact=no" target="_blank" title="SCImago Journal &amp; Country Rank"><img border="0" height="64px;" src="https://www.scimagojr.com/journal_img.php?id=21076" alt="SCImago Journal &amp; Country Rank"  /></a><a href="https://www.scopus.com/sourceid/28773?dgcid=sc_widget_citescore" style="text-decoration:none; color:#505050;">
+<div
+style="height:100px; width:120px; font-family:Arial, Verdana, helvetica, sans-serif; background-color:#ffffff; display:inline-block;">
+<div style="padding:0px16p;">
+<div style="padding-top:3px; line-height:1;">
+<div style="float:left; font-size:28px;">
+<span id="citescoreVal"
+style="letter-spacing:-2px; display:inline-block; padding-top:7px; line-height:.75;">6.1</span>
+</div>
+<div
+style="float:right; font-size:14px; padding-top:3px; text-align: right;">
+<span id="citescoreYearVal" style="display:block;">2025</span>CiteScore
+</div>
+</div>
+<div style="clear:both;">
+
+</div>
+<div style="padding-top:3px;">
+<div style="height:4px; background-color:#DCDCDC;">
+<div id="percentActBar" style="height:4px; background-color:#007398;">
+ 
+</div>
+</div>
+<div style="font-size:11px;">
+<span id="citescorePerVal">?th percentile</span>
+</div>
+</div>
+<div style="font-size:12px; text-align:right;">
+Powered by
+ <span><img alt="Scopus" style="width:50px; height:15px;" src="https://www.scopus.com/static/images/scopusLogoOrange.svg"></span>
+</div>
+</div>
+</div>
+</a></nobr>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top;">
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1002/nau.24782"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1002/nau.24782" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1002/nau.24782" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2558,11 +2410,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Zacarias LC, Câmara KJdC, Alves BM, et al. Validation of the World
-Health Organization Disability Assessment Schedule (WHODAS 2.0) for
-individuals with COPD. , org. Disability and Rehabilitation.
-2021;44(19):5663–5668.
-doi:<a href="https://doi.org/10.1080/09638288.2021.1948117" target="_blank">10.1080/09638288.2021.1948117</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1080/09638288.2021.1948117"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1080/09638288.2021.1948117" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1080/09638288.2021.1948117" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2605,11 +2453,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Gama DT, Ferracioli-Gama MC, Barela JA, Takahashi ACM, Pellegrini
-AM, Hiraga CY. Autonomous nervous system modulation in supine and
-standing postures in children with probable developmental coordination
-disorder. , org. Heliyon. 2021;7(1):e06111.
-doi:<a href="https://doi.org/10.1016/j.heliyon.2021.e06111" target="_blank">10.1016/j.heliyon.2021.e06111</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.heliyon.2021.e06111"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.heliyon.2021.e06111" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.heliyon.2021.e06111" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2652,11 +2496,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>do Nascimento RA, Vieira MCA, dos Santos Aguiar Gonçalves RS, et
-al. Cutoff points of adiposity anthropometric indices for low muscle
-mass screening in middle-aged and older healthy women. , org. BMC
-Musculoskeletal Disorders. 2021;22(1).
-doi:<a href="https://doi.org/10.1186/s12891-021-04532-x" target="_blank">10.1186/s12891-021-04532-x</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s12891-021-04532-x"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s12891-021-04532-x" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s12891-021-04532-x" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2699,10 +2539,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Barreto MCA, Moraleida FRJ, Graminha CV, Leite CF, Castro SS, Nunes
-ACL. Functioning in the fibromyalgia syndrome: validity and reliability
-of the WHODAS 2.0. , org. Advances in Rheumatology. 2021;61(1).
-doi:<a href="https://doi.org/10.1186/s42358-021-00216-1" target="_blank">10.1186/s42358-021-00216-1</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s42358-021-00216-1"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s42358-021-00216-1" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s42358-021-00216-1" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2781,12 +2618,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Mota GR, Simim MAdM, dos Santos IA, Sasaki JE, Marocolo M.
-&lt;p&gt;Effects of Wearing Compression Stockings on Exercise
-Performance and Associated Indicators: A Systematic Review&lt;/p&gt; ,
-org. Open Access Journal of Sports Medicine. 2020;Volume 11:29–42. <a
-href="doi:10.2147/oajsm.s198809"
-class="uri">doi:10.2147/oajsm.s198809</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.2147%2FOAJSM.S198809"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.2147%2FOAJSM.S198809" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.2147%2FOAJSM.S198809" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2829,11 +2661,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Oliveira Vilar Neto J, da Silva CA, Meneses GC, et al. Novel
-renal biomarkers show that creatine supplementation is safe: a
-double-blind, placebo-controlled randomized clinical trial. , org.
-Toxicology Research. 2020;9(3):263–270.
-doi:<a href="https://doi.org/10.1093/toxres/tfaa028" target="_blank">10.1093/toxres/tfaa028</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1093/toxres/tfaa028"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1093/toxres/tfaa028" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1093/toxres/tfaa028" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2876,11 +2704,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Rosenbaum S, Morell R, Abdel-Baki A, et al. Assessing physical
-activity in people with mental illness: 23-country reliability and
-validity of the simple physical activity questionnaire (SIMPAQ). , org.
-BMC Psychiatry. 2020;20(1).
-doi:<a href="https://doi.org/10.1186/s12888-020-2473-0" target="_blank">10.1186/s12888-020-2473-0</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s12888-020-2473-0"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s12888-020-2473-0" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s12888-020-2473-0" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -2966,10 +2790,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Oliveira Assumpção C, Barreto RV, de Lima LCR, et al. A single
-bout of downhill running attenuates subsequent level running-induced
-fatigue. , org. Scientific Reports. 2020;10(1).
-doi:<a href="https://doi.org/10.1038/s41598-020-76008-2" target="_blank">10.1038/s41598-020-76008-2</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1038/s41598-020-76008-2"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1038/s41598-020-76008-2" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1038/s41598-020-76008-2" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3012,11 +2833,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Albano TR, Rodrigues CAS, Melo AKP, de Paula PO, Almeida GPL.
-Clinical Decision Algorithm Associated With Return to Sport After
-Anterior Cruciate Ligament Reconstruction. , org. Journal of Athletic
-Training. 2020;55(7):691–698.
-doi:<a href="https://doi.org/10.4085/1062-6050-82-19" target="_blank">10.4085/1062-6050-82-19</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.4085/1062-6050-82-19"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.4085/1062-6050-82-19" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.4085/1062-6050-82-19" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3059,11 +2876,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>da Silva Venâncio L, Coutinho BD, Mont’Alverne DGB, Andrade RF.
-Burnout and quality of life among correctional officers in a women’s
-correctional facility. , org. Revista Brasileira de Medicina do
-Trabalho. 2020;18(03):312–321.
-doi:<a href="https://doi.org/10.47626/1679-4435-2020-561" target="_blank">10.47626/1679-4435-2020-561</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.47626/1679-4435-2020-561"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.47626/1679-4435-2020-561" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.47626/1679-4435-2020-561" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3106,11 +2919,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Ferreira VMLM, Oliveira RR, Nazareno TS, Freitas LV, Mendonça LD.
-Interaction of foot and hip factors identifies Achilles tendinopathy
-occurrence in recreational runners. , org. Physical Therapy in Sport.
-2020;45:111–119.
-doi:<a href="https://doi.org/10.1016/j.ptsp.2020.06.006" target="_blank">10.1016/j.ptsp.2020.06.006</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.ptsp.2020.06.006"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.ptsp.2020.06.006" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.ptsp.2020.06.006" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3153,11 +2962,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>DANTAS AAG, BARBOSA IR, CASTRO SSd, FERREIRA CWS, CAMARA SMAd,
-DANTAS DdS. PREVALENCE AND FACTORS ASSOCIATED WITH CONSTIPATION IN
-PREMENOPAUSAL WOMEN: A COMMUNITY-BASED STUDY. , org. Arquivos de
-Gastroenterologia. 2020;57(2):188–192.
-doi:<a href="https://doi.org/10.1590/s0004-2803.202000000-36" target="_blank">10.1590/s0004-2803.202000000-36</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1590/s0004-2803.202000000-36"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1590/s0004-2803.202000000-36" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1590/s0004-2803.202000000-36" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3200,11 +3005,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Fontenele MQS, Moreira MA, de Moura ACR, de Figueiredo VB, Driusso
-P, Nascimento SL. Pelvic floor dysfunction distress is correlated with
-quality of life, but not with muscle function. , org. Archives of
-Gynecology and Obstetrics. 2020;303(1):143–149.
-doi:<a href="https://doi.org/10.1007/s00404-020-05770-5" target="_blank">10.1007/s00404-020-05770-5</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1007/s00404-020-05770-5"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s00404-020-05770-5" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s00404-020-05770-5" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3283,11 +3084,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>dos Santos Franco YR, Miyamoto GC, Franco KFM, de Oliveira RR,
-Cabral CMN. Exercise therapy in the treatment of tendinopathies of the
-lower limbs: a protocol of a systematic review. , org. Systematic
-Reviews. 2019;8(1).
-doi:<a href="https://doi.org/10.1186/s13643-019-1058-9" target="_blank">10.1186/s13643-019-1058-9</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s13643-019-1058-9"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s13643-019-1058-9" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s13643-019-1058-9" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3330,11 +3127,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Lima POP, Melo WPX, Bezerra MA, Almeida GPL, Nunes ACL, Oliveira RR.
-Intraexaminer and Interexaminer Reproducibility of the Downing Test for
-Sacroiliac Joint Evaluation of Symptomatic and Asymptomatic Individuals.
-, org. Journal of Chiropractic Medicine. 2019;18(3):163–170.
-doi:<a href="https://doi.org/10.1016/j.jcm.2018.11.007" target="_blank">10.1016/j.jcm.2018.11.007</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.jcm.2018.11.007"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.jcm.2018.11.007" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.jcm.2018.11.007" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3377,11 +3170,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Almeida GPL, Albano TR, Melo AKP. Hand-held dynamometer identifies
-asymmetries in torque of the quadriceps muscle after anterior cruciate
-ligament reconstruction. , org. Knee Surgery, Sports Traumatology,
-Arthroscopy. 2018;27(8):2494–2501.
-doi:<a href="https://doi.org/10.1007/s00167-018-5245-3" target="_blank">10.1007/s00167-018-5245-3</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1007/s00167-018-5245-3"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s00167-018-5245-3" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s00167-018-5245-3" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3424,11 +3213,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Lopes LKR, Scianni AA, Lima LO, de Carvalho Lana R,
-Rodrigues-De-Paula F. The Mini-BESTest is an independent predictor of
-falls in Parkinson Disease. , org. Brazilian Journal of Physical
-Therapy. 2020;24(5):433–440.
-doi:<a href="https://doi.org/10.1016/j.bjpt.2019.07.006" target="_blank">10.1016/j.bjpt.2019.07.006</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.bjpt.2019.07.006"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.bjpt.2019.07.006" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.bjpt.2019.07.006" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3471,11 +3256,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Vieira MCA, da Câmara SMA, Moreira MA, Pirkle CM, Vafaei A, Maciel
-ÁCC. Symptoms of urinary incontinence and pelvic organ prolapse and
-physical performance in middle-aged women from Northeast Brazil: a
-cross-sectional study. , org. BMC Women’s Health. 2019;19(1).
-doi:<a href="https://doi.org/10.1186/s12905-019-0786-2" target="_blank">10.1186/s12905-019-0786-2</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s12905-019-0786-2"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s12905-019-0786-2" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s12905-019-0786-2" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3560,11 +3341,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Santos VS, de Melo do Espirito Santo C, Castro e Silva TF, et
-al. Costs of Disabling Musculoskeletal Pain in Children and Adolescents:
-A Cost-of-Illness Prospective Cohort Study. , org. Journal of
-Orthopaedic &amp; Sports Physical Therapy. 2024;54(12):766–775.
-doi:<a href="https://doi.org/10.2519/jospt.2024.12735" target="_blank">10.2519/jospt.2024.12735</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.2519/jospt.2024.12735"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.2519/jospt.2024.12735" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.2519/jospt.2024.12735" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3607,11 +3384,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Sharma S, Pathak A, Parker R, et al. How Low Back Pain is Managed—A
-Mixed-Methods Study in 32 Countries. Part 2 of Low Back Pain in Low- and
-Middle-Income Countries Series. , org. Journal of Orthopaedic &amp;
-Sports Physical Therapy. 2024;54(8):560–572.
-doi:<a href="https://doi.org/10.2519/jospt.2024.12406" target="_blank">10.2519/jospt.2024.12406</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.2519/jospt.2024.12406"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.2519/jospt.2024.12406" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.2519/jospt.2024.12406" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3783,11 +3556,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Silva SdL, Derhon V, Nunes ACL, et al. Handgrip strength is
-associated with functioning in patients with mental disorders: A
-two-center cross-sectional study. , org. Journal of Psychiatric
-Research. 2024;180:131–137.
-doi:<a href="https://doi.org/10.1016/j.jpsychires.2024.09.047" target="_blank">10.1016/j.jpsychires.2024.09.047</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.jpsychires.2024.09.047" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.jpsychires.2024.09.047" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -3959,11 +3728,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Soares CL, Magalhães JP, Faria-Fortini I, Batista LR, Andrea
-Oliveira Lima L, Faria CD. Barriers and facilitators to access
-post-stroke rehabilitation services in the first six months of recovery
-in Brazil. , org. Disability and Rehabilitation. 2024;46(23):5601–5607.
-doi:<a href="https://doi.org/10.1080/09638288.2024.2310756" target="_blank">10.1080/09638288.2024.2310756</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1080/09638288.2024.2310756" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1080/09638288.2024.2310756" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -4042,12 +3807,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Cahalin L, Landis E, Formiga M. Hemoglobin, maximal heart rate and
-work capacity, as well as time to exhaustion are significantly improved
-with combined hypoxia and aerobic exercise training in healthy adults: a
-meta-analysis. , org. European Journal of Preventive Cardiology.
-2023;30(Supplement_1).
-doi:<a href="https://doi.org/10.1093/eurjpc/zwad125.127" target="_blank">10.1093/eurjpc/zwad125.127</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1093/eurjpc/zwad125.127" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1093/eurjpc/zwad125.127" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -4090,12 +3850,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Lourenco MV, Borelli WV, Duran‐Aniotz C, Zimmer ER, de Castro SS.
-Promoting diversity and overcoming publication barriers in Latin
-American neuroscience and Alzheimer’s disease research: A call to
-action. , org. Alzheimer’s &amp; Dementia: Translational Research &amp;
-Clinical Interventions. 2023;9(1).
-doi:<a href="https://doi.org/10.1002/trc2.12378" target="_blank">10.1002/trc2.12378</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1002/trc2.12378"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1002/trc2.12378" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1002/trc2.12378" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -4181,11 +3936,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Costa BOd, Andrade LS, Botton CE, Alberton CL. Effects of a
-Telehealth Stretching Exercise Program on Pain, Sleep, Depression, and
-Functionality of Women with Fibromyalgia during the COVID-19 Pandemic: A
-Randomized Clinical Trial. , org. Sustainability. 2023;15(3):2604.
-doi:<a href="https://doi.org/10.3390/su15032604" target="_blank">10.3390/su15032604</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.3390/su15032604" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.3390/su15032604" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -4228,10 +3979,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Almeida GPL, Rios JFM. Lower-Limb Kinematics and Clinical Outcomes:
-Correlation Does Not Imply Causality. , org. Journal of Orthopaedic
-&amp; Sports Physical Therapy. 2023;53(11):723.
-doi:<a href="https://doi.org/10.2519/jospt.2023.0203" target="_blank">10.2519/jospt.2023.0203</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.2519/jospt.2023.0203" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.2519/jospt.2023.0203" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -4274,11 +4022,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Derhon V, Guimarães MEA, Vancampfort D, Moraleida FRdJ, Schuch FB.
-Association between physical activity and global functioning in
-individuals with mental disorders: A systematic review and
-meta-analysis. , org. Psychiatry Research. 2023;326:115312.
-doi:<a href="https://doi.org/10.1016/j.psychres.2023.115312" target="_blank">10.1016/j.psychres.2023.115312</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.psychres.2023.115312"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.psychres.2023.115312" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.psychres.2023.115312" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -4321,12 +4065,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Queiroz JHM, Frota JP, dos Reis FA, de Oliveira RR. Development
-and Predictive Validation of the Brazilian Adductor Performance Test for
-Estimating the Chance of Hip Adductor Injuries in Elite Soccer Athletes.
-, org. International Journal of Sports Physiology and Performance.
-2023;18(6):653–659.
-doi:<a href="https://doi.org/10.1123/ijspp.2022-0306" target="_blank">10.1123/ijspp.2022-0306</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1123/ijspp.2022-0306"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1123/ijspp.2022-0306" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1123/ijspp.2022-0306" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -4369,12 +4108,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Queiroz JHM, Murakawa YAB, de Castro SS, Almeida GPL, de Oliveira
-RR. Biopsychosocial Model Domains in Clinical Practice Guidelines for
-Return to Sport After ACL Injury: Systematic Review Using the AGREE II
-Checklist. , org. Sports Health: A Multidisciplinary Approach.
-2022;15(2):165–175.
-doi:<a href="https://doi.org/10.1177/19417381221094582" target="_blank">10.1177/19417381221094582</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1177/19417381221094582"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1177/19417381221094582" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1177/19417381221094582" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -4460,12 +4194,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Silva TFCe, Medeiros PMdSS, Leite CF, Castro SS, Nunes ACL,
-Jesus‐Moraleida FR. Is it time to rethink disability assessment in low
-back pain? Reliability, internal consistency, and construct validity of
-the Brazilian WHODAS 2.0 for chronic low back pain. , org. Physiotherapy
-Research International. 2023;28(4).
-doi:<a href="https://doi.org/10.1002/pri.2025" target="_blank">10.1002/pri.2025</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1002/pri.2025" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1002/pri.2025" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -4544,12 +4273,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Almeida GPL, da Costa RMO, Albano TR, Tavares MLA, Marques AP.
-Translation, cross‐cultural adaptation, validation and responsiveness in
-the Brazilian Portuguese version of the Knee Injury and Osteoarthritis
-Outcome Score (KOOS‐BR). , org. Knee Surgery, Sports Traumatology,
-Arthroscopy. 2022;30(10):3343–3349.
-doi:<a href="https://doi.org/10.1007/s00167-022-06911-w" target="_blank">10.1007/s00167-022-06911-w</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s00167-022-06911-w" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s00167-022-06911-w" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -4678,11 +4402,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Mendes NS, Malaguti C, dos Anjos Sena L, et al. Spirituality and
-religiosity are associated with physical and psychological status in
-patients with chronic obstructive pulmonary disease. , org. Journal of
-Clinical Nursing. 2021;31(5-6):669–678.
-doi:<a href="https://doi.org/10.1111/jocn.15926" target="_blank">10.1111/jocn.15926</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1111/jocn.15926"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1111/jocn.15926" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1111/jocn.15926" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -4725,11 +4445,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Leite LC, Carvalho L, Queiroz DMd, et al. Can the post-COVID-19
-functional status scale discriminate between patients with different
-levels of fatigue, quality of life and functional performance? , org.
-Pulmonology. 2022;28(3):220–223.
-doi:<a href="https://doi.org/10.1016/j.pulmoe.2022.01.001" target="_blank">10.1016/j.pulmoe.2022.01.001</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.pulmoe.2022.01.001"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.pulmoe.2022.01.001" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.pulmoe.2022.01.001" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -4858,10 +4574,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Rosa SdSRF, da Silva AKA, dos Santos CR, et al. Effects of vaccine
-registration on disease prophylaxis: a systematic review. , org.
-BioMedical Engineering OnLine. 2022;21(1).
-doi:<a href="https://doi.org/10.1186/s12938-022-01053-z" target="_blank">10.1186/s12938-022-01053-z</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s12938-022-01053-z"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s12938-022-01053-z" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s12938-022-01053-z" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -4947,11 +4660,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Furlanetto KC, Correia NS, Mesquita R, et al. Reference Values for 7
-Different Protocols of Simple Functional Tests: A Multicenter Study. ,
-org. Archives of Physical Medicine and Rehabilitation.
-2022;103(1):20–28.
-doi:<a href="https://doi.org/10.1016/j.apmr.2021.08.009" target="_blank">10.1016/j.apmr.2021.08.009</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.apmr.2021.08.009"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.apmr.2021.08.009" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.apmr.2021.08.009" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5030,10 +4739,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Spina G, Casale P, Albert PS, et al. Nighttime features derived from
-topic models for classification of patients with COPD. , org. Computers
-in Biology and Medicine. 2021;132:104322.
-doi:<a href="https://doi.org/10.1016/j.compbiomed.2021.104322" target="_blank">10.1016/j.compbiomed.2021.104322</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.compbiomed.2021.104322"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.compbiomed.2021.104322" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.compbiomed.2021.104322" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5162,11 +4868,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Gama DT, Ferracioli-Gama MC, Barela JA, Takahashi ACM, Pellegrini
-AM, Hiraga CY. Autonomous nervous system modulation in supine and
-standing postures in children with probable developmental coordination
-disorder. , org. Heliyon. 2021;7(1):e06111.
-doi:<a href="https://doi.org/10.1016/j.heliyon.2021.e06111" target="_blank">10.1016/j.heliyon.2021.e06111</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.heliyon.2021.e06111"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.heliyon.2021.e06111" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.heliyon.2021.e06111" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5252,10 +4954,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Castro SS, Ferreira AF, Sampaio EGM, Araujo CM, Dantas THM, Dantas
-DdS. What is the most appropriate way to analyse the WHODAS 2.0 score? ,
-org. Physiotherapy Practice and Research. 2021;42(1):35–41.
-doi:<a href="https://doi.org/10.3233/ppr-200448" target="_blank">10.3233/ppr-200448</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.3233/ppr-200448" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.3233/ppr-200448" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5298,10 +4997,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>De Jesus K, De Jesus K, Gonçalves P, et al. Lateral kinetic
-proficiency and asymmetry in backstroke start performed with horizontal
-and vertical handgrips. , org. Sports Biomechanics. 2018;20(1):71–85.
-doi:<a href="https://doi.org/10.1080/14763141.2018.1522368" target="_blank">10.1080/14763141.2018.1522368</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1080/14763141.2018.1522368"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1080/14763141.2018.1522368" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1080/14763141.2018.1522368" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5344,11 +5040,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Zacarias LC, Câmara KJdC, Alves BM, et al. Validation of the World
-Health Organization Disability Assessment Schedule (WHODAS 2.0) for
-individuals with COPD. , org. Disability and Rehabilitation.
-2021;44(19):5663–5668.
-doi:<a href="https://doi.org/10.1080/09638288.2021.1948117" target="_blank">10.1080/09638288.2021.1948117</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1080/09638288.2021.1948117"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1080/09638288.2021.1948117" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1080/09638288.2021.1948117" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5434,11 +5126,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Fontenele MQS, Moreira MA, de Moura ACR, de Figueiredo VB, Driusso
-P, Nascimento SL. Pelvic floor dysfunction distress is correlated with
-quality of life, but not with muscle function. , org. Archives of
-Gynecology and Obstetrics. 2020;303(1):143–149.
-doi:<a href="https://doi.org/10.1007/s00404-020-05770-5" target="_blank">10.1007/s00404-020-05770-5</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1007/s00404-020-05770-5"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s00404-020-05770-5" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s00404-020-05770-5" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5517,10 +5205,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Castro SS. Correspondence: Functioning assessment by the World
-Health Organization Disability Assessment Schedule 2.0 – WHODAS. , org.
-Journal of Physiotherapy. 2021;67(1):72.
-doi:<a href="https://doi.org/10.1016/j.jphys.2020.11.004" target="_blank">10.1016/j.jphys.2020.11.004</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.jphys.2020.11.004" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.jphys.2020.11.004" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5563,10 +5248,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Oliveira Assumpção C, Barreto RV, de Lima LCR, et al. A single
-bout of downhill running attenuates subsequent level running-induced
-fatigue. , org. Scientific Reports. 2020;10(1).
-doi:<a href="https://doi.org/10.1038/s41598-020-76008-2" target="_blank">10.1038/s41598-020-76008-2</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1038/s41598-020-76008-2"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1038/s41598-020-76008-2" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1038/s41598-020-76008-2" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5609,10 +5291,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Pinheiro Sobreira Bezerra LR, Britto DF, Ribeiro Frota IP, et
-al. The Impact of Urinary Incontinence on Sexual Function: A Systematic
-Review. , org. Sexual Medicine Reviews. 2020;8(3):393–402.
-doi:<a href="https://doi.org/10.1016/j.sxmr.2019.06.009" target="_blank">10.1016/j.sxmr.2019.06.009</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.sxmr.2019.06.009" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.sxmr.2019.06.009" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5655,11 +5334,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Rosenbaum S, Morell R, Abdel-Baki A, et al. Assessing physical
-activity in people with mental illness: 23-country reliability and
-validity of the simple physical activity questionnaire (SIMPAQ). , org.
-BMC Psychiatry. 2020;20(1).
-doi:<a href="https://doi.org/10.1186/s12888-020-2473-0" target="_blank">10.1186/s12888-020-2473-0</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s12888-020-2473-0"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s12888-020-2473-0" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s12888-020-2473-0" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5702,16 +5377,17 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Gomes AS, de Sá Ferreira A, Reis FJJ, de Jesus-Moraleida FR,
-Nogueira LAC, Meziat-Filho N. Association Between Low Back Pain and
-Biomedical Beliefs in Academics of Physiotherapy. , org. Spine.
-2020;45(19):1354–1359.
-doi:<a href="https://doi.org/10.1097/BRS.0000000000003487" target="_blank">10.1097/BRS.0000000000003487</a>
-Gomes AS, de Sá Ferreira A, Reis FJJ, de Jesus-Moraleida FR, Nogueira
-LAC, Meziat-Filho N. Association Between Low Back Pain and Biomedical
-Beliefs in Academics of Physiotherapy. , org. Spine.
-2020;45(19):1354–1359.
-doi:<a href="https://doi.org/10.1097/BRS.0000000000003487" target="_blank">10.1097/BRS.0000000000003487</a><br>
+<br>list(doi =
+“doi:<a href="https://doi.org/10.1097/BRS.0000000000003487" target="_blank">10.1097/BRS.0000000000003487</a>”,
+error = “Error in curl::curl_fetch_memory(x<span
+class="math inline">\(url\)</span>url, handle = x<span
+class="math inline">\(url\)</span>handle) : Could not resolve hostname
+[api.crossref.org]:not resolve host: api.crossref.org”) list(doi =
+“doi:<a href="https://doi.org/10.1097/BRS.0000000000003487" target="_blank">10.1097/BRS.0000000000003487</a>”,
+error = “Error in curl::curl_fetch_memory(x<span
+class="math inline">\(url\)</span>url, handle = x<span
+class="math inline">\(url\)</span>handle) : Could not resolve hostname
+[api.crossref.org]:not resolve host: api.crossref.org”)<br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1097/BRS.000000000000348710.1097/brs.0000000000003487"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1097/BRS.0000000000003487" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1097/BRS.000000000000348710.1097/brs.0000000000003487" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5754,11 +5430,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Marocolo M, Simim MAM, Bernanrdino A, Monteiro IR, Patterson S, Mota
-GR. Response to comment: ischemic preconditioning and exercise
-performance: shedding light through smallest worthwhile. , org. European
-Journal of Applied Physiology. 2020;120(4):939–940.
-doi:<a href="https://doi.org/10.1007/s00421-020-04329-1" target="_blank">10.1007/s00421-020-04329-1</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s00421-020-04329-1" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s00421-020-04329-1" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5801,11 +5473,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Lima CTS, Brito GA, Karbage SAL, et al. Pelvic floor ultrasound
-finds after episiotomy and severe perineal tear: systematic review and
-meta-analysis. , org. The Journal of Maternal-Fetal &amp; Neonatal
-Medicine. 2020;35(12):2375–2386.
-doi:<a href="https://doi.org/10.1080/14767058.2020.1786049" target="_blank">10.1080/14767058.2020.1786049</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1080/14767058.2020.1786049"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1080/14767058.2020.1786049" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1080/14767058.2020.1786049" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5848,11 +5516,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Albano TR, Rodrigues CAS, Melo AKP, de Paula PO, Almeida GPL.
-Clinical Decision Algorithm Associated With Return to Sport After
-Anterior Cruciate Ligament Reconstruction. , org. Journal of Athletic
-Training. 2020;55(7):691–698.
-doi:<a href="https://doi.org/10.4085/1062-6050-82-19" target="_blank">10.4085/1062-6050-82-19</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.4085/1062-6050-82-19"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.4085/1062-6050-82-19" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.4085/1062-6050-82-19" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -5938,10 +5602,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Lima DP, de Almeida SB, Bonfadini JdC, et al. Clinical correlates of
-sarcopenia and falls in Parkinson’s disease. Mogi M, org. PLOS ONE.
-2020;15(3):e0227238. <a href="doi:10.1371/journal.pone.0227238"
-class="uri">doi:10.1371/journal.pone.0227238</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1371%2Fjournal.pone.0227238"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1371%2Fjournal.pone.0227238" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1371%2Fjournal.pone.0227238" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -6020,11 +5681,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Almeida GPL, Albano TR, Melo AKP. Hand-held dynamometer identifies
-asymmetries in torque of the quadriceps muscle after anterior cruciate
-ligament reconstruction. , org. Knee Surgery, Sports Traumatology,
-Arthroscopy. 2018;27(8):2494–2501.
-doi:<a href="https://doi.org/10.1007/s00167-018-5245-3" target="_blank">10.1007/s00167-018-5245-3</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1007/s00167-018-5245-3"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s00167-018-5245-3" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s00167-018-5245-3" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -6067,11 +5724,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>dos Santos Franco YR, Miyamoto GC, Franco KFM, de Oliveira RR,
-Cabral CMN. Exercise therapy in the treatment of tendinopathies of the
-lower limbs: a protocol of a systematic review. , org. Systematic
-Reviews. 2019;8(1).
-doi:<a href="https://doi.org/10.1186/s13643-019-1058-9" target="_blank">10.1186/s13643-019-1058-9</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s13643-019-1058-9"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s13643-019-1058-9" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s13643-019-1058-9" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -6157,11 +5810,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Vieira MCA, da Câmara SMA, Moreira MA, Pirkle CM, Vafaei A, Maciel
-ÁCC. Symptoms of urinary incontinence and pelvic organ prolapse and
-physical performance in middle-aged women from Northeast Brazil: a
-cross-sectional study. , org. BMC Women’s Health. 2019;19(1).
-doi:<a href="https://doi.org/10.1186/s12905-019-0786-2" target="_blank">10.1186/s12905-019-0786-2</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s12905-019-0786-2"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s12905-019-0786-2" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s12905-019-0786-2" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -6204,11 +5853,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Lopes LKR, Scianni AA, Lima LO, de Carvalho Lana R,
-Rodrigues-De-Paula F. The Mini-BESTest is an independent predictor of
-falls in Parkinson Disease. , org. Brazilian Journal of Physical
-Therapy. 2020;24(5):433–440.
-doi:<a href="https://doi.org/10.1016/j.bjpt.2019.07.006" target="_blank">10.1016/j.bjpt.2019.07.006</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.bjpt.2019.07.006"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.bjpt.2019.07.006" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.bjpt.2019.07.006" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -6380,11 +6025,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Castro S, Leite CF, Coenen M, Buchalla CM. The World Health
-Organization Disability Assessment Schedule 2 (WHODAS 2.0): remarks on
-the need to revise the WHODAS. , org. Cadernos de Saúde Pública.
-2019;35(7).
-doi:<a href="https://doi.org/10.1590/0102-311x00000519" target="_blank">10.1590/0102-311x00000519</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1590/0102-311x00000519" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1590/0102-311x00000519" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -6513,11 +6154,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Santos VS, de Melo do Espirito Santo C, Castro e Silva TF, et
-al. Costs of Disabling Musculoskeletal Pain in Children and Adolescents:
-A Cost-of-Illness Prospective Cohort Study. , org. Journal of
-Orthopaedic &amp; Sports Physical Therapy. 2024;54(12):766–775.
-doi:<a href="https://doi.org/10.2519/jospt.2024.12735" target="_blank">10.2519/jospt.2024.12735</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.2519/jospt.2024.12735"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.2519/jospt.2024.12735" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.2519/jospt.2024.12735" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -6560,11 +6197,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Sharma S, Pathak A, Parker R, et al. How Low Back Pain is Managed—A
-Mixed-Methods Study in 32 Countries. Part 2 of Low Back Pain in Low- and
-Middle-Income Countries Series. , org. Journal of Orthopaedic &amp;
-Sports Physical Therapy. 2024;54(8):560–572.
-doi:<a href="https://doi.org/10.2519/jospt.2024.12406" target="_blank">10.2519/jospt.2024.12406</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.2519/jospt.2024.12406"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.2519/jospt.2024.12406" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.2519/jospt.2024.12406" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -6650,11 +6283,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Silva SdL, Derhon V, Nunes ACL, et al. Handgrip strength is
-associated with functioning in patients with mental disorders: A
-two-center cross-sectional study. , org. Journal of Psychiatric
-Research. 2024;180:131–137.
-doi:<a href="https://doi.org/10.1016/j.jpsychires.2024.09.047" target="_blank">10.1016/j.jpsychires.2024.09.047</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.jpsychires.2024.09.047" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.jpsychires.2024.09.047" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -6826,12 +6455,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Medeiros de Queiroz JH, Silva Rodrigues CA, Scattone Silva R, Leão
-Peixoto Almeida G, Bezerra MA, de Oliveira RR. Verbal instructions for
-attentional focus influence the results of tests for return to sport
-after anterior cruciate ligament reconstruction. , org. Journal of
-Sports Sciences. dezembro 2024:1–9.
-doi:<a href="https://doi.org/10.1080/02640414.2024.2430904" target="_blank">10.1080/02640414.2024.2430904</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1080/02640414.2024.2430904" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1080/02640414.2024.2430904" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -6874,12 +6498,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Hatakeyama BA, Camargo BIA, Santos VS, et al. Corrigendum to
-Prevalence of disabling musculoskeletal pain in children and adolescents
-in Brazil: Across-sectional study [Brazilian Journal of Physical Therapy
-28 (2024) 100593]. , org. Brazilian Journal of Physical Therapy.
-2024;28(3):101076.
-doi:<a href="https://doi.org/10.1016/j.bjpt.2024.101076" target="_blank">10.1016/j.bjpt.2024.101076</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.bjpt.2024.101076"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.bjpt.2024.101076" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.bjpt.2024.101076" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -7001,12 +6620,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Cahalin L, Landis E, Formiga M. Hemoglobin, maximal heart rate and
-work capacity, as well as time to exhaustion are significantly improved
-with combined hypoxia and aerobic exercise training in healthy adults: a
-meta-analysis. , org. European Journal of Preventive Cardiology.
-2023;30(Supplement_1).
-doi:<a href="https://doi.org/10.1093/eurjpc/zwad125.127" target="_blank">10.1093/eurjpc/zwad125.127</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1093/eurjpc/zwad125.127" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1093/eurjpc/zwad125.127" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -7092,12 +6706,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Lourenco MV, Borelli WV, Duran‐Aniotz C, Zimmer ER, de Castro SS.
-Promoting diversity and overcoming publication barriers in Latin
-American neuroscience and Alzheimer’s disease research: A call to
-action. , org. Alzheimer’s &amp; Dementia: Translational Research &amp;
-Clinical Interventions. 2023;9(1).
-doi:<a href="https://doi.org/10.1002/trc2.12378" target="_blank">10.1002/trc2.12378</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1002/trc2.12378"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1002/trc2.12378" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1002/trc2.12378" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -7140,12 +6749,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Queiroz JHM, Frota JP, dos Reis FA, de Oliveira RR. Development
-and Predictive Validation of the Brazilian Adductor Performance Test for
-Estimating the Chance of Hip Adductor Injuries in Elite Soccer Athletes.
-, org. International Journal of Sports Physiology and Performance.
-2023;18(6):653–659.
-doi:<a href="https://doi.org/10.1123/ijspp.2022-0306" target="_blank">10.1123/ijspp.2022-0306</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1123/ijspp.2022-0306"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1123/ijspp.2022-0306" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1123/ijspp.2022-0306" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -7188,10 +6792,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Almeida GPL, Rios JFM. Lower-Limb Kinematics and Clinical Outcomes:
-Correlation Does Not Imply Causality. , org. Journal of Orthopaedic
-&amp; Sports Physical Therapy. 2023;53(11):723.
-doi:<a href="https://doi.org/10.2519/jospt.2023.0203" target="_blank">10.2519/jospt.2023.0203</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.2519/jospt.2023.0203" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.2519/jospt.2023.0203" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -7234,11 +6835,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Derhon V, Guimarães MEA, Vancampfort D, Moraleida FRdJ, Schuch FB.
-Association between physical activity and global functioning in
-individuals with mental disorders: A systematic review and
-meta-analysis. , org. Psychiatry Research. 2023;326:115312.
-doi:<a href="https://doi.org/10.1016/j.psychres.2023.115312" target="_blank">10.1016/j.psychres.2023.115312</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.psychres.2023.115312"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.psychres.2023.115312" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.psychres.2023.115312" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -7281,12 +6878,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Queiroz JHM, Murakawa YAB, de Castro SS, Almeida GPL, de Oliveira
-RR. Biopsychosocial Model Domains in Clinical Practice Guidelines for
-Return to Sport After ACL Injury: Systematic Review Using the AGREE II
-Checklist. , org. Sports Health: A Multidisciplinary Approach.
-2022;15(2):165–175.
-doi:<a href="https://doi.org/10.1177/19417381221094582" target="_blank">10.1177/19417381221094582</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1177/19417381221094582"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1177/19417381221094582" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1177/19417381221094582" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -7415,12 +7007,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Silva TFCe, Medeiros PMdSS, Leite CF, Castro SS, Nunes ACL,
-Jesus‐Moraleida FR. Is it time to rethink disability assessment in low
-back pain? Reliability, internal consistency, and construct validity of
-the Brazilian WHODAS 2.0 for chronic low back pain. , org. Physiotherapy
-Research International. 2023;28(4).
-doi:<a href="https://doi.org/10.1002/pri.2025" target="_blank">10.1002/pri.2025</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1002/pri.2025" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1002/pri.2025" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -7542,12 +7129,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Almeida GPL, da Costa RMO, Albano TR, Tavares MLA, Marques AP.
-Translation, cross‐cultural adaptation, validation and responsiveness in
-the Brazilian Portuguese version of the Knee Injury and Osteoarthritis
-Outcome Score (KOOS‐BR). , org. Knee Surgery, Sports Traumatology,
-Arthroscopy. 2022;30(10):3343–3349.
-doi:<a href="https://doi.org/10.1007/s00167-022-06911-w" target="_blank">10.1007/s00167-022-06911-w</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s00167-022-06911-w" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s00167-022-06911-w" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -7590,11 +7172,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Mendes NS, Malaguti C, dos Anjos Sena L, et al. Spirituality and
-religiosity are associated with physical and psychological status in
-patients with chronic obstructive pulmonary disease. , org. Journal of
-Clinical Nursing. 2021;31(5-6):669–678.
-doi:<a href="https://doi.org/10.1111/jocn.15926" target="_blank">10.1111/jocn.15926</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1111/jocn.15926"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1111/jocn.15926" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1111/jocn.15926" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -7766,11 +7344,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Furlanetto KC, Correia NS, Mesquita R, et al. Reference Values for 7
-Different Protocols of Simple Functional Tests: A Multicenter Study. ,
-org. Archives of Physical Medicine and Rehabilitation.
-2022;103(1):20–28.
-doi:<a href="https://doi.org/10.1016/j.apmr.2021.08.009" target="_blank">10.1016/j.apmr.2021.08.009</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.apmr.2021.08.009"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.apmr.2021.08.009" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.apmr.2021.08.009" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -7856,10 +7430,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Moreira MA, da Câmara SMA, Fernandes SGG, Azevedo IG, Cavalcanti
-Maciel ÁC. Metabolic syndrome in middle-aged and older women: A
-cross-sectional study. , org. Women’s Health. 2022;18.
-doi:<a href="https://doi.org/10.1177/17455065211070673" target="_blank">10.1177/17455065211070673</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1177/17455065211070673"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1177/17455065211070673" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1177/17455065211070673" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -7902,12 +7473,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Albano TR, Lima PODP, Rodrigues CAS, Melo AKP, Tavares MLA, Almeida
-GPL. Measurement properties of the Brazilian Portuguese anterior
-cruciate ligament - return to sport after injury (ACL-RSI) scale short
-version after anterior cruciate ligament reconstruction. , org.
-Brazilian Journal of Physical Therapy. 2022;26(4):100421.
-doi:<a href="https://doi.org/10.1016/j.bjpt.2022.100421" target="_blank">10.1016/j.bjpt.2022.100421</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.bjpt.2022.100421"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.bjpt.2022.100421" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.bjpt.2022.100421" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -7986,10 +7552,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Castro SS, Ferreira AF, Sampaio EGM, Araujo CM, Dantas THM, Dantas
-DdS. What is the most appropriate way to analyse the WHODAS 2.0 score? ,
-org. Physiotherapy Practice and Research. 2021;42(1):35–41.
-doi:<a href="https://doi.org/10.3233/ppr-200448" target="_blank">10.3233/ppr-200448</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.3233/ppr-200448" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.3233/ppr-200448" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8032,10 +7595,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Spina G, Casale P, Albert PS, et al. Nighttime features derived from
-topic models for classification of patients with COPD. , org. Computers
-in Biology and Medicine. 2021;132:104322.
-doi:<a href="https://doi.org/10.1016/j.compbiomed.2021.104322" target="_blank">10.1016/j.compbiomed.2021.104322</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.compbiomed.2021.104322"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.compbiomed.2021.104322" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.compbiomed.2021.104322" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8293,11 +7853,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Fontenele MQS, Moreira MA, de Moura ACR, de Figueiredo VB, Driusso
-P, Nascimento SL. Pelvic floor dysfunction distress is correlated with
-quality of life, but not with muscle function. , org. Archives of
-Gynecology and Obstetrics. 2020;303(1):143–149.
-doi:<a href="https://doi.org/10.1007/s00404-020-05770-5" target="_blank">10.1007/s00404-020-05770-5</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1007/s00404-020-05770-5"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s00404-020-05770-5" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s00404-020-05770-5" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8340,11 +7896,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Zacarias LC, Câmara KJdC, Alves BM, et al. Validation of the World
-Health Organization Disability Assessment Schedule (WHODAS 2.0) for
-individuals with COPD. , org. Disability and Rehabilitation.
-2021;44(19):5663–5668.
-doi:<a href="https://doi.org/10.1080/09638288.2021.1948117" target="_blank">10.1080/09638288.2021.1948117</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1080/09638288.2021.1948117"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1080/09638288.2021.1948117" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1080/09638288.2021.1948117" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8387,11 +7939,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>do Nascimento RA, Vieira MCA, dos Santos Aguiar Gonçalves RS, et
-al. Cutoff points of adiposity anthropometric indices for low muscle
-mass screening in middle-aged and older healthy women. , org. BMC
-Musculoskeletal Disorders. 2021;22(1).
-doi:<a href="https://doi.org/10.1186/s12891-021-04532-x" target="_blank">10.1186/s12891-021-04532-x</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s12891-021-04532-x"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s12891-021-04532-x" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s12891-021-04532-x" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8470,11 +8018,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Rosenbaum S, Morell R, Abdel-Baki A, et al. Assessing physical
-activity in people with mental illness: 23-country reliability and
-validity of the simple physical activity questionnaire (SIMPAQ). , org.
-BMC Psychiatry. 2020;20(1).
-doi:<a href="https://doi.org/10.1186/s12888-020-2473-0" target="_blank">10.1186/s12888-020-2473-0</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s12888-020-2473-0"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s12888-020-2473-0" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s12888-020-2473-0" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8517,10 +8061,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Castro SS. Correspondence: Functioning assessment by the World
-Health Organization Disability Assessment Schedule 2.0 – WHODAS. , org.
-Journal of Physiotherapy. 2021;67(1):72.
-doi:<a href="https://doi.org/10.1016/j.jphys.2020.11.004" target="_blank">10.1016/j.jphys.2020.11.004</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.jphys.2020.11.004" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.jphys.2020.11.004" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8563,16 +8104,17 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Gomes AS, de Sá Ferreira A, Reis FJJ, de Jesus-Moraleida FR,
-Nogueira LAC, Meziat-Filho N. Association Between Low Back Pain and
-Biomedical Beliefs in Academics of Physiotherapy. , org. Spine.
-2020;45(19):1354–1359.
-doi:<a href="https://doi.org/10.1097/BRS.0000000000003487" target="_blank">10.1097/BRS.0000000000003487</a>
-Gomes AS, de Sá Ferreira A, Reis FJJ, de Jesus-Moraleida FR, Nogueira
-LAC, Meziat-Filho N. Association Between Low Back Pain and Biomedical
-Beliefs in Academics of Physiotherapy. , org. Spine.
-2020;45(19):1354–1359.
-doi:<a href="https://doi.org/10.1097/BRS.0000000000003487" target="_blank">10.1097/BRS.0000000000003487</a><br>
+<br>list(doi =
+“doi:<a href="https://doi.org/10.1097/BRS.0000000000003487" target="_blank">10.1097/BRS.0000000000003487</a>”,
+error = “Error in curl::curl_fetch_memory(x<span
+class="math inline">\(url\)</span>url, handle = x<span
+class="math inline">\(url\)</span>handle) : Could not resolve hostname
+[api.crossref.org]:not resolve host: api.crossref.org”) list(doi =
+“doi:<a href="https://doi.org/10.1097/BRS.0000000000003487" target="_blank">10.1097/BRS.0000000000003487</a>”,
+error = “Error in curl::curl_fetch_memory(x<span
+class="math inline">\(url\)</span>url, handle = x<span
+class="math inline">\(url\)</span>handle) : Could not resolve hostname
+[api.crossref.org]:not resolve host: api.crossref.org”)<br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1097/BRS.000000000000348710.1097/brs.0000000000003487"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1097/BRS.0000000000003487" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1097/BRS.000000000000348710.1097/brs.0000000000003487" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8615,11 +8157,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Albano TR, Rodrigues CAS, Melo AKP, de Paula PO, Almeida GPL.
-Clinical Decision Algorithm Associated With Return to Sport After
-Anterior Cruciate Ligament Reconstruction. , org. Journal of Athletic
-Training. 2020;55(7):691–698.
-doi:<a href="https://doi.org/10.4085/1062-6050-82-19" target="_blank">10.4085/1062-6050-82-19</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.4085/1062-6050-82-19"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.4085/1062-6050-82-19" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.4085/1062-6050-82-19" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8662,11 +8200,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Lopes LKR, Scianni AA, Lima LO, de Carvalho Lana R,
-Rodrigues-De-Paula F. The Mini-BESTest is an independent predictor of
-falls in Parkinson Disease. , org. Brazilian Journal of Physical
-Therapy. 2020;24(5):433–440.
-doi:<a href="https://doi.org/10.1016/j.bjpt.2019.07.006" target="_blank">10.1016/j.bjpt.2019.07.006</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.bjpt.2019.07.006"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.bjpt.2019.07.006" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.bjpt.2019.07.006" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8709,11 +8243,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Marocolo M, Simim MAM, Bernanrdino A, Monteiro IR, Patterson S, Mota
-GR. Response to comment: ischemic preconditioning and exercise
-performance: shedding light through smallest worthwhile. , org. European
-Journal of Applied Physiology. 2020;120(4):939–940.
-doi:<a href="https://doi.org/10.1007/s00421-020-04329-1" target="_blank">10.1007/s00421-020-04329-1</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s00421-020-04329-1" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s00421-020-04329-1" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8756,11 +8286,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Ferreira VMLM, Oliveira RR, Nazareno TS, Freitas LV, Mendonça LD.
-Interaction of foot and hip factors identifies Achilles tendinopathy
-occurrence in recreational runners. , org. Physical Therapy in Sport.
-2020;45:111–119.
-doi:<a href="https://doi.org/10.1016/j.ptsp.2020.06.006" target="_blank">10.1016/j.ptsp.2020.06.006</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.ptsp.2020.06.006"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.ptsp.2020.06.006" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.ptsp.2020.06.006" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8803,12 +8329,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Lima DP, de Almeida SB, Bonfadini JdC, et al. Effects of a power
-strength training using elastic resistance exercises on the motor and
-non-motor symptoms in patients with Parkinson’s disease H&amp;Y 1–3:
-study protocol for a randomised controlled trial (PARK-BAND Study). ,
-org. BMJ Open. 2020;10(10):e039941.
-doi:<a href="https://doi.org/10.1136/bmjopen-2020-039941" target="_blank">10.1136/bmjopen-2020-039941</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1136/bmjopen-2020-039941"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1136/bmjopen-2020-039941" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1136/bmjopen-2020-039941" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8851,11 +8372,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Fontenele MQS, Moreira MA, de Moura ACR, de Figueiredo VB, Driusso
-P, Nascimento SL. Pelvic floor dysfunction distress is correlated with
-quality of life, but not with muscle function. , org. Archives of
-Gynecology and Obstetrics. 2020;303(1):143–149.
-doi:<a href="https://doi.org/10.1007/s00404-020-05770-5" target="_blank">10.1007/s00404-020-05770-5</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1007/s00404-020-05770-5"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s00404-020-05770-5" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s00404-020-05770-5" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8898,10 +8415,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>de Oliveira Assumpção C, Barreto RV, de Lima LCR, et al. A single
-bout of downhill running attenuates subsequent level running-induced
-fatigue. , org. Scientific Reports. 2020;10(1).
-doi:<a href="https://doi.org/10.1038/s41598-020-76008-2" target="_blank">10.1038/s41598-020-76008-2</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1038/s41598-020-76008-2"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1038/s41598-020-76008-2" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1038/s41598-020-76008-2" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -8980,11 +8494,7 @@ SJR<sup>5</sup>, Qualis<sup>6</sup>, Open Access<sup>7</sup>)
 </tr>
 <tr>
 <td valign="top;">
-<br>Almeida GPL, Albano TR, Melo AKP. Hand-held dynamometer identifies
-asymmetries in torque of the quadriceps muscle after anterior cruciate
-ligament reconstruction. , org. Knee Surgery, Sports Traumatology,
-Arthroscopy. 2018;27(8):2494–2501.
-doi:<a href="https://doi.org/10.1007/s00167-018-5245-3" target="_blank">10.1007/s00167-018-5245-3</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1007/s00167-018-5245-3"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1007/s00167-018-5245-3" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1007/s00167-018-5245-3" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -9027,11 +8537,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>dos Santos Franco YR, Miyamoto GC, Franco KFM, de Oliveira RR,
-Cabral CMN. Exercise therapy in the treatment of tendinopathies of the
-lower limbs: a protocol of a systematic review. , org. Systematic
-Reviews. 2019;8(1).
-doi:<a href="https://doi.org/10.1186/s13643-019-1058-9" target="_blank">10.1186/s13643-019-1058-9</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s13643-019-1058-9"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s13643-019-1058-9" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s13643-019-1058-9" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -9074,11 +8580,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Vieira MCA, da Câmara SMA, Moreira MA, Pirkle CM, Vafaei A, Maciel
-ÁCC. Symptoms of urinary incontinence and pelvic organ prolapse and
-physical performance in middle-aged women from Northeast Brazil: a
-cross-sectional study. , org. BMC Women’s Health. 2019;19(1).
-doi:<a href="https://doi.org/10.1186/s12905-019-0786-2" target="_blank">10.1186/s12905-019-0786-2</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1186/s12905-019-0786-2"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1186/s12905-019-0786-2" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1186/s12905-019-0786-2" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -9121,11 +8623,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Lopes LKR, Scianni AA, Lima LO, de Carvalho Lana R,
-Rodrigues-De-Paula F. The Mini-BESTest is an independent predictor of
-falls in Parkinson Disease. , org. Brazilian Journal of Physical
-Therapy. 2020;24(5):433–440.
-doi:<a href="https://doi.org/10.1016/j.bjpt.2019.07.006" target="_blank">10.1016/j.bjpt.2019.07.006</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1016/j.bjpt.2019.07.006"></a><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1016/j.bjpt.2019.07.006" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1016/j.bjpt.2019.07.006" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -9383,11 +8881,7 @@ Powered by
 </tr>
 <tr>
 <td valign="top;">
-<br>Castro S, Leite CF, Coenen M, Buchalla CM. The World Health
-Organization Disability Assessment Schedule 2 (WHODAS 2.0): remarks on
-the need to revise the WHODAS. , org. Cadernos de Saúde Pública.
-2019;35(7).
-doi:<a href="https://doi.org/10.1590/0102-311x00000519" target="_blank">10.1590/0102-311x00000519</a><br>
+<br><br>
 <div style="vertical-align: middle; display: inline-block;">
 <nobr><img style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" src="https://badges.altmetric.com/?score=?&types=????????"><a style="display: inline-block; float: left; margin:0.1em 0.3em 0.1em 0.3em;" data-legend="hover-right" class="__dimensions_badge_embed__" data-doi="10.1590/0102-311x00000519" data-style="small_circle"></a><a href="https://plu.mx/plum/a/?doi=10.1590/0102-311x00000519" data-popup="hidden" data-size="medium" class="plumx-plum-print-popup" data-site="plum" data-hide-when-empty="false"></a><a style="border-radius:10%; border-style: solid; margin:0.1em 0.3em 0.1em 0.3em; padding:0.4em 0.3em 0.4em 0.3em; text-decoration:none; text-align: center; display:inline-block; float:left; color:black;">
 Qualis
@@ -9468,42 +8962,14 @@ href="https://doaj.org"><strong>DOAJ</strong></a><br><br><br><a style="float:rig
 <hr style="height:2px;border-width:0;color:black;background-color:black">
 <div id="corpo-editorial-de-periódicos" class="section level3 tabset">
 <h3 class="tabset"><strong>Corpo editorial de periódicos</strong></h3>
-<div class="datatables html-widget html-fill-item" id="htmlwidget-d140479f05656f0c26e7" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-d140479f05656f0c26e7">{"x":null,"evals":[],"jsHooks":[]}</script>
-<p><strong>Fontes</strong>: <a
-href="https://orcid.org"><strong>ORCID</strong></a></p>
-<p><br><a style="float:right" href="#top"><b>Início  </b>
-<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
-</a><br></p>
 <p><br></p>
 </div>
 <div id="revisor-de-periódicos" class="section level3 tabset">
 <h3 class="tabset"><strong>Revisor de periódicos</strong></h3>
-<div class="datatables html-widget html-fill-item" id="htmlwidget-f2a28c3e7d5b350146bc" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-f2a28c3e7d5b350146bc">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>20/12/2026<\/caption>","data":[["2023","2023","2020","2020","2020","2024","2018","2024","2023","2023","2023","2023","2022","2019","2020","2018","2019","2019","2017","2015","2025","2024","2023","2024","2022","2017","2016","2023","2020","2020"],["2023","2023","2020","2020","2020","2025","2025","2025","2024","2024","2023","2023","2022","2020","2020","2020","2019","2019","2017","2015","2025","2024","2024","2024","2022","2017","2016","2023","2020","2022"],["CAMILA FERREIRA LEITE","LIDIANE ANDREA OLIVEIRA LIMA","LIDIANE ANDREA OLIVEIRA LIMA","MARIO ANTONIO DE MOURA SIMIM","MARIO ANTONIO DE MOURA SIMIM","PEDRO OLAVO DE PAULA LIMA","RAFAEL BARRETO DE MESQUITA","RAFAEL BARRETO DE MESQUITA","RAFAEL BARRETO DE MESQUITA","RAFAEL BARRETO DE MESQUITA","RAFAEL BARRETO DE MESQUITA","RAFAEL BARRETO DE MESQUITA","RAFAEL BARRETO DE MESQUITA","RAFAEL BARRETO DE MESQUITA","RAFAEL BARRETO DE MESQUITA","RAFAEL BARRETO DE MESQUITA","RAFAEL BARRETO DE MESQUITA","RAFAEL BARRETO DE MESQUITA","RAFAEL BARRETO DE MESQUITA","RAFAEL BARRETO DE MESQUITA","RODRIGO RIBEIRO DE OLIVEIRA","RODRIGO RIBEIRO DE OLIVEIRA","RODRIGO RIBEIRO DE OLIVEIRA","RODRIGO RIBEIRO DE OLIVEIRA","RODRIGO RIBEIRO DE OLIVEIRA","RODRIGO RIBEIRO DE OLIVEIRA","SHAMYR SULYVAN DE CASTRO","SIMONY LIRA DO NASCIMENTO","SIMONY LIRA DO NASCIMENTO","JOSE CARLOS TATMATSU ROCHA"],["Brazilian Journal of Physical Therapy","Journal of Stroke and Cerebrovascular Diseases","BMC Neurology","PLoS ONE",null,"Brazilian Journal of Physical Therapy","Respirology","ERJ Open Research","Fisioterapia e Pesquisa","European Journal of Physiotherapy","Journal of Aging and Physical Activity","Physiotherapy Theory and Practice",null,"Current Medical Research and Opinion","CHEST Journal","COPD Journal of Chronic Obstructive Pulmonary Disease","Journal of Thoracic Disease","European Respiratory Journal","Lung","Health and Quality of Life Outcomes","Brazilian Journal of Physical Therapy","Journal of Bodywork and Movement Therapies","Sports Health A Multidisciplinary Approach","Physiotherapy Theory and Practice","Sports Medicine - Open","Bone and Joint Research","International Journal of Environmental Research and Public Health","BMJ Open","BMC Pregnancy and Childbirth","Photochemical & Photobiological Sciences"],["0.996","0.690","0.747","0.726","0.438","0.996","1.904","1.361","   NA","0.357","0.639","0.619","0.714","0.830","2.047","0.622","0.608","5.076","1.034","1.111","0.996","0.409","1.264","0.619","2.015","1.392","0.927","0.930","1.066","0.636"],["4.6","3.8","4.0","4.8","2.3","4.6","11.6"," 6.0","  NA"," 2.6"," 3.4"," 4.0"," 3.8"," 4.4","11.2"," 4.0"," 2.9","27.2"," 6.6"," 6.3"," 4.6"," 1.7"," 6.9"," 4.0","10.3"," 7.4","9.8","4.1","4.8","6.2"],[1,1,1,1,1,4,3,4,2,2,1,3,2,2,2,5,1,1,2,2,1,3,2,1,1,1,1,1,2,2],["US","US","US","US","US","US","GB","GB","GB","GB","GB","GB","GB","GB","GB","GB","GB","GB","GB","GB","US","US","GB","GB","US","GB","NZ","GB","US","US"]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano (início)<\/th>\n      <th>Ano (fim)<\/th>\n      <th>Docente<\/th>\n      <th>Periódico<\/th>\n      <th>SJR<\/th>\n      <th>CiteScore<\/th>\n      <th>Pareceres<\/th>\n      <th>País<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"Destaques - Representação em Corpo de Revisores de Periódicos Científicos"},{"extend":"csv","text":"CSV","filename":"Destaques - Representação em Corpo de Revisores de Periódicos Científicos"},{"extend":"pdf","text":"PDF","title":"Destaques - Representação em Corpo de Revisores de Periódicos Científicos","filename":"Destaques - Representação em Corpo de Revisores de Periódicos Científicos"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"}},"columnDefs":[{"className":"dt-right","targets":6},{"name":"Ano (início)","targets":0},{"name":"Ano (fim)","targets":1},{"name":"Docente","targets":2},{"name":"Periódico","targets":3},{"name":"SJR","targets":4},{"name":"CiteScore","targets":5},{"name":"Pareceres","targets":6},{"name":"País","targets":7}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
-<p><strong>Fontes</strong>: <a
-href="https://orcid.org"><strong>ORCID</strong></a></p>
-<p><br><a style="float:right" href="#top"><b>Início  </b>
-<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
-</a><br></p>
 <p><br></p>
 </div>
 <div id="associações" class="section level3 tabset">
 <h3 class="tabset"><strong>Associações</strong></h3>
-<div class="datatables html-widget html-fill-item" id="htmlwidget-f536cad406d9bc42ba6b" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-f536cad406d9bc42ba6b">{"x":{"filter":"none","vertical":false,"extensions":["Buttons","Responsive"],"caption":"<caption>20/12/2026<\/caption>","data":[["","",""],["Atual","Atual","Atual"],["Marcela Ferracioli","Rafael Mesquita","Rafael Mesquita"],["Sociedade Brasileira de Comportamento Motor","Associação Brasileira de Fisioterapia Cardiorrespiratória e Fisioterapia em Terapia Intensiva (ASSOBRAFIR)","European Respiratory Society"],[null,null,null],["BR","BR","CH"]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Ano (início)<\/th>\n      <th>Ano (fim)<\/th>\n      <th>Docente<\/th>\n      <th>Afiliação<\/th>\n      <th>Atuação<\/th>\n      <th>País<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"colReorder":false,"pageLength":4,"width":"100%","scrollX":false,"dom":"Bftip","searchHighlight":true,"buttons":[{"extend":"copy","text":"Copiar","filename":"Destaques - Representação em Entidades Científicas"},{"extend":"csv","text":"CSV","filename":"Destaques - Representação em Entidades Científicas"},{"extend":"pdf","text":"PDF","title":"Destaques - Representação em Entidades Científicas","filename":"Destaques - Representação em Entidades Científicas"}],"language":{"info":"Mostrando de _START_ até _END_ de _TOTAL_","zeroRecords":"Nenhum registro encontrado","search":"Pesquisar","paginate":{"next":"Próximo","previous":"Anterior"}},"columnDefs":[{"name":"Ano (início)","targets":0},{"name":"Ano (fim)","targets":1},{"name":"Docente","targets":2},{"name":"Afiliação","targets":3},{"name":"Atuação","targets":4},{"name":"País","targets":5}],"order":[],"autoWidth":false,"orderClasses":false,"responsive":true,"lengthMenu":[4,10,25,50,100]},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
-<p><strong>Fontes</strong>: <a
-href="https://orcid.org"><strong>ORCID</strong></a></p>
-<p><br><a style="float:right" href="#top"><b>Início  </b>
-<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
-</a><br></p>
-<div class="datatables html-widget html-fill-item" id="htmlwidget-121a1a76a9ceb1a75772" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-121a1a76a9ceb1a75772">{"x":null,"evals":[],"jsHooks":[]}</script>
-<p><strong>Fontes</strong>: <a
-href="https://orcid.org"><strong>ORCID</strong></a></p>
-<p><br><a style="float:right" href="#top"><b>Início  </b>
-<svg aria-hidden="true" role="img" viewBox="0 0 512 512" style="height:1em;width:1em;vertical-align:-0.125em;margin-left:auto;margin-right:auto;font-size:inherit;fill:currentColor;overflow:visible;position:relative;"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 231c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71V376c0 13.3-10.7 24-24 24s-24-10.7-24-24V193.9l-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 119c9.4-9.4 24.6-9.4 33.9 0L385 231z"/></svg>
-</a><br></p>
 <p><br></p>
 </div>
 <div id="bancas-examinadoras" class="section level3 tabset">
@@ -9531,7 +8997,7 @@ href="https://orcid.org"><strong>ORCID</strong></a></p>
 <br>
 
 <div style="text-align: center; vertical-align: baseline">
-  <p>Copyright &copy; 2021-<script type="text/javascript">document.write( new Date().getFullYear() );</script> Arthur de Sá Ferreira, DSc. Todos os direitos reservados. Última atualização em <time datetime="2026-12-20">20/12/2026</time>.</p></div>
+  <p>Copyright &copy; 2021-<script type="text/javascript">document.write( new Date().getFullYear() );</script> Arthur de Sá Ferreira, DSc. Todos os direitos reservados. Última atualização em <time datetime="2026-12-25">25/12/2026</time>.</p></div>
 
 <div style="text-align: center; vertical-align: baseline;">
   <p><b>Observatório</b> por <a id="cy-effective-orcid-url" class="underline" href="https://orcid.org/0000-0001-7014-2002" target="orcid.widget" rel="me noopener noreferrer" style="vertical-align: baseline;"> <img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width: 1em; margin-inline-start: 0.5em" alt="ORCID iD icon"/> Arthur de Sá Ferreira</a> está licenciado sob <a rel="license" data-spdx="Apache-2.0" href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a></p>
